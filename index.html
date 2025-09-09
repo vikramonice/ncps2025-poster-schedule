@@ -1,0 +1,3985 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NCPS 2025 - Poster Presentation Schedule</title>
+    <meta name="description" content="Find your NCPS 2025 poster presentation schedule, board numbers, and session details">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --secondary-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --accent-gradient: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: var(--primary-gradient);
+            min-height: 100vh;
+            padding: 20px;
+            background-attachment: fixed;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 24px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            animation: slideIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px) scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .header {
+            background: var(--secondary-gradient);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.15) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            position: relative;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+            letter-spacing: -0.5px;
+        }
+
+        .header .subtitle {
+            font-size: 1.2em;
+            opacity: 0.95;
+            position: relative;
+            font-weight: 400;
+        }
+
+        .header .event-date {
+            font-size: 1em;
+            margin-top: 10px;
+            opacity: 0.9;
+            font-weight: 500;
+        }
+
+        .stats-bar {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2em;
+            font-weight: 700;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9em;
+            opacity: 0.9;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .search-section {
+            padding: 40px 30px;
+            background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+        }
+
+        .search-options {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+        }
+
+        .search-option {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+            padding: 10px 20px;
+            border-radius: 25px;
+            transition: all 0.3s;
+            background: white;
+            border: 2px solid #e0e0e0;
+        }
+
+        .search-option:hover {
+            border-color: #764ba2;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(118, 75, 162, 0.2);
+        }
+
+        .search-option input[type="radio"] {
+            width: 20px;
+            height: 20px;
+            accent-color: #764ba2;
+        }
+
+        .search-option.active {
+            background: var(--primary-gradient);
+            color: white;
+            border-color: transparent;
+        }
+
+        .search-container {
+            display: flex;
+            gap: 15px;
+            max-width: 700px;
+            margin: 0 auto 20px;
+        }
+
+        .search-input {
+            flex: 1;
+            padding: 16px 24px;
+            font-size: 16px;
+            border: 2px solid #e0e0e0;
+            border-radius: 50px;
+            transition: all 0.3s;
+            background: white;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: #764ba2;
+            box-shadow: 0 0 0 4px rgba(118, 75, 162, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .search-btn {
+            padding: 16px 40px;
+            background: var(--accent-gradient);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(79, 172, 254, 0.3);
+            white-space: nowrap;
+        }
+
+        .search-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(79, 172, 254, 0.4);
+        }
+
+        .search-btn:active {
+            transform: translateY(-1px);
+        }
+
+        .search-tip {
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+            margin-top: 15px;
+        }
+
+        .quick-filters {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .filter-chip {
+            padding: 8px 16px;
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 20px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .filter-chip:hover {
+            border-color: #764ba2;
+            background: #f8f4ff;
+            transform: translateY(-2px);
+        }
+
+        .results-section {
+            padding: 30px;
+            min-height: 300px;
+            background: #fafafa;
+        }
+
+        .results-header {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 60px 20px;
+            color: #999;
+        }
+
+        .no-results-icon {
+            font-size: 4em;
+            margin-bottom: 20px;
+            opacity: 0.5;
+        }
+
+        .no-results-text {
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+
+        .no-results-hint {
+            font-size: 0.95em;
+            color: #aaa;
+        }
+
+        .result-card {
+            background: white;
+            border-radius: 16px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s;
+            animation: fadeInUp 0.4s ease-out;
+            border-left: 4px solid;
+            border-image: var(--primary-gradient) 1;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .result-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .poster-badges {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .badge {
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-size: 13px;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            letter-spacing: 0.3px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .badge-day {
+            background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+            color: white;
+        }
+
+        .badge-board {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+        }
+
+        .badge-session {
+            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+            color: white;
+        }
+
+        .poster-info {
+            display: grid;
+            gap: 16px;
+        }
+
+        .info-row {
+            display: grid;
+            grid-template-columns: 150px 1fr;
+            gap: 15px;
+            align-items: start;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: #764ba2;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .info-value {
+            color: #333;
+            line-height: 1.6;
+            word-break: break-word;
+        }
+
+        .info-value strong {
+            color: #000;
+            font-weight: 600;
+        }
+
+        .footer {
+            background: #2d3748;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .footer a {
+            color: #4facfe;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .header .subtitle {
+                font-size: 1em;
+            }
+            
+            .search-container {
+                flex-direction: column;
+            }
+            
+            .search-btn {
+                width: 100%;
+            }
+            
+            .info-row {
+                grid-template-columns: 1fr;
+                gap: 5px;
+            }
+            
+            .info-label {
+                font-size: 12px;
+            }
+            
+            .stat-item {
+                flex: 1 1 100px;
+            }
+            
+            .search-options {
+                gap: 15px;
+            }
+            
+            .search-option {
+                padding: 8px 15px;
+                font-size: 14px;
+            }
+        }
+
+        /* Loading animation */
+        .searching {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #764ba2;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-left: 10px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎯 NCPS 2025</h1>
+            <div class="subtitle">National Conference on Polar Sciences</div>
+            <div class="subtitle">Poster Presentation Schedule</div>
+            <div class="event-date">📅 16-18 September 2025</div>
+        </div>
+
+        <div class="stats-bar">
+            <div class="stat-item">
+                <span class="stat-number" id="totalPosters">382</span>
+                <span class="stat-label">Total Posters</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">3</span>
+                <span class="stat-label">Days</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="totalSessions">12</span>
+                <span class="stat-label">Sessions</span>
+            </div>
+        </div>
+
+        <div class="search-section">
+            <div class="search-options">
+                <label class="search-option active" id="regOption">
+                    <input type="radio" id="searchByReg" name="searchType" value="registration" checked>
+                    <span>Registration Number</span>
+                </label>
+                <label class="search-option" id="nameOption">
+                    <input type="radio" id="searchByName" name="searchType" value="name">
+                    <span>Presenter Name</span>
+                </label>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" 
+                       class="search-input" 
+                       id="searchInput" 
+                       placeholder="Enter Registration Number (e.g., NCPS2025/175 or just 175)"
+                       autocomplete="off">
+                <button class="search-btn" id="searchBtn">
+                    🔍 Search
+                </button>
+            </div>
+            
+            <div class="search-tip">
+                💡 Quick tip: You can search with partial information (e.g., just "175" or "Kumar")
+            </div>
+
+            <div class="quick-filters">
+                <div class="filter-chip" onclick="filterByDay('Day 1')">Day 1</div>
+                <div class="filter-chip" onclick="filterByDay('Day 2')">Day 2</div>
+                <div class="filter-chip" onclick="filterByDay('Day 3')">Day 3</div>
+                <div class="filter-chip" onclick="showAll()">Show All</div>
+            </div>
+        </div>
+
+        <div class="results-section" id="resultsSection">
+            <div class="no-results">
+                <div class="no-results-icon">🔍</div>
+                <div class="no-results-text">Ready to search!</div>
+                <div class="no-results-hint">Enter a registration number or presenter name above</div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2025 NCPS - National Conference on Polar Sciences</p>
+            <p style="margin-top: 10px; font-size: 14px;">
+                For queries, contact: <a href="mailto:ncps2025@example.com">ncps2025@example.com</a>
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // POSTER DATA - This will be replaced with your actual data
+        // You'll need to update this array with the complete data from your Excel file
+        const postersData = 
+            // Sample data - Replace this with your actual data
+            [
+			  {
+				"boardNo": "P.B. 1",
+				"sessionNo": "1a",
+				"sessionName": "Geochronology, Geochemistry and Petrology",
+				"registrationNo": "NCPS2025/175",
+				"presenterName": "Mr. Akash Kumar Pandey",
+				"abstractTitle": "Lithological interpretation of sub ice terrain of Princess Elizabeth Land, East Antarctica through englacial rock fragments",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 2",
+				"sessionNo": "1a",
+				"sessionName": "Geochronology, Geochemistry and Petrology",
+				"registrationNo": "NCPS2025/275",
+				"presenterName": "Ms. Rashmi Saini",
+				"abstractTitle": "Dronning Maud Land links to East African Orogeny and TOAST: A review from Tectometamorphic process, Geochronological and Geophysical perspective",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 3",
+				"sessionNo": "1a",
+				"sessionName": "Geochronology, Geochemistry and Petrology",
+				"registrationNo": "NCPS2025/394",
+				"presenterName": "Mr. Ali Habib Alvi",
+				"abstractTitle": "Microscale Geochemical Variability in Seamount-Top Polymetallic Nodules from the West Sewel Ridge, Andaman Sea",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 4",
+				"sessionNo": "1b",
+				"sessionName": "Crustal Evolution: Insight from Recent Geophysical and Geological Investigations",
+				"registrationNo": "NCPS2025/353",
+				"presenterName": "Ms. Nirmita Chaudhari",
+				"abstractTitle": "Blue Ice Moraines (BIMs) dating: a non-conventional proxy for understanding the ice sheet stability in Antarctica and sub-ice geology",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 5",
+				"sessionNo": "1c",
+				"sessionName": "Geodesy and geodynamics",
+				"registrationNo": "NCPS2025/293",
+				"presenterName": "Mr. Avirajsinh Jadav",
+				"abstractTitle": "Rapid Ice Mass Loss from the Lambert Glacier-Amery Ice Shelf System through Meltwater Pulse 1A and the Early Holocene",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 6",
+				"sessionNo": "1d",
+				"sessionName": "Antarctic Geological Evolution and GeoEAIS",
+				"registrationNo": "NCPS2025/203",
+				"presenterName": "Mr. Sandro Chatterjee",
+				"abstractTitle": "Mid-Neoproterozoic extension in the Larsemann Hills, East Antarctica: Tectonic constraints on Indo-Antarctic correlation in Rodinia",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 7",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/82",
+				"presenterName": "Mr. Sunil Kumar",
+				"abstractTitle": "Auroral Dynamics linked to Phases of Substorm and their Implication for\nRadio Wave Propagation",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 8",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/139",
+				"presenterName": "Mr. Shubham Jigneshbhai Mehta",
+				"abstractTitle": "Quantifying Polar Ionospheric TEC Response to Geomagnetic Storms: Exploring Seasonal and Latitudinal Dependencies",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 9",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/151",
+				"presenterName": "Dr. Nilesh Chauhan",
+				"abstractTitle": "A Compact All-Sky Camera System for Auroral Monitoring: Development \nand Performance Assessment",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 10",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/173",
+				"presenterName": "Dr. Alok Kumar Ranjan",
+				"abstractTitle": "Latitudinal Distribution of Thermospheric Nitric Oxide (NO) Infrared Radiative Cooling During May and October 2024 Geomagnetic Storms",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 11",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/212",
+				"presenterName": "Mr. Deepak S",
+				"abstractTitle": "EMIC wave -driven energetic particle precipitation during the recovery phase of a geomagnetic storm",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 12",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/251",
+				"presenterName": "Mr. Govind Narayanan K",
+				"abstractTitle": "On the response of the mesopause region over an Indian Antarctic station Bharati to the geomagnetic storm of 23-24 March 2023",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 13",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/261",
+				"presenterName": "Dr. Kshitiz Upadhyay",
+				"abstractTitle": "Storm-Time Dynamics of Subauroral Polarization Streams and Their Coupling Between High and Mid-Latitude Ionosphere During Solar Cycle 25",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 14",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/295",
+				"presenterName": "Mr. Siddhant",
+				"abstractTitle": "Greenland Sea Ice Decline and Its Linkages to Hindu Kush Monsoon Precipitation: Role of Arctic Oscillation, Indian Ocean SSTs, and Remote Teleconnections",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 15",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/379",
+				"presenterName": "Mr. Gaurav Verma",
+				"abstractTitle": "Ionospheric TEC Variability and Phase Scintillation Response over Antarctica during Geomagnetic Storms of 2012.",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 16",
+				"sessionNo": "2b",
+				"sessionName": "Weather and Climate",
+				"registrationNo": "NCPS2025/75",
+				"presenterName": "Ms. Chittella Sai Prabala Swetha",
+				"abstractTitle": "Radiosonde measurements and Polar WRF simulations of low-level wind jets in the Amundsen Sea Embayment, West Antarctica",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 17",
+				"sessionNo": "2b",
+				"sessionName": "Weather and Climate",
+				"registrationNo": "NCPS2025/107",
+				"presenterName": "Dr. Reetambhara Dutta",
+				"abstractTitle": "Signature of Sudden Stratospheric Warming in the Polar and its Antipodal UMLT region",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 18",
+				"sessionNo": "2b",
+				"sessionName": "Weather and Climate",
+				"registrationNo": "NCPS2025/127",
+				"presenterName": "Mr. Lekhraj Saini",
+				"abstractTitle": "Arctic Precipitation: New insights and statistics from long term observations at Ny-Ålesund",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 19",
+				"sessionNo": "2b",
+				"sessionName": "Weather and Climate",
+				"registrationNo": "NCPS2025/232",
+				"presenterName": "Ms. Shrayasi Samanta",
+				"abstractTitle": "Accelerating Greenland Ice Sheet Melt and its impact on South Asian Summer Monsoon",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 20",
+				"sessionNo": "2b",
+				"sessionName": "Weather and Climate",
+				"registrationNo": "NCPS2025/345",
+				"presenterName": "Mr. Nishant Gautam",
+				"abstractTitle": "North Eurasian Soil Moisture as a Potential Predictor of Indian Summer Monsoon Rainfall in a changing Climate",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 21",
+				"sessionNo": "2b",
+				"sessionName": "Weather and Climate",
+				"registrationNo": "NCPS2025/346",
+				"presenterName": "Mr. Deepak",
+				"abstractTitle": "Influence of Arctic Oscillation on Wintertime Air Pollution Over Northern India: Exploring Teleconnections and Aerosol Dynamics",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 22",
+				"sessionNo": "2c",
+				"sessionName": "Atmospheric Chemistry and Aerosols",
+				"registrationNo": "NCPS2025/36",
+				"presenterName": "Mr. Ritesh Kumar",
+				"abstractTitle": "Investigation of transport pathways of Black Carbon to the Arctic",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 23",
+				"sessionNo": "2c",
+				"sessionName": "Atmospheric Chemistry and Aerosols",
+				"registrationNo": "NCPS2025/87",
+				"presenterName": "Ms. Anjali Sathyanath",
+				"abstractTitle": "What drove the high Total Column Ozone event in the Arctic in March 2024?",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 24",
+				"sessionNo": "2c",
+				"sessionName": "Atmospheric Chemistry and Aerosols",
+				"registrationNo": "NCPS2025/104",
+				"presenterName": "Ms. Sandhya Singh",
+				"abstractTitle": "Atmospheric Trace Gases and Cloud Condensation Nuclei in Southern Ocean Marine Boundary Layer",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 25",
+				"sessionNo": "2c",
+				"sessionName": "Atmospheric Chemistry and Aerosols",
+				"registrationNo": "NCPS2025/376",
+				"presenterName": "Pranali Laxman Thakur",
+				"abstractTitle": "Rainfall related Gamma ray enhancement observed at Arctic",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 26",
+				"sessionNo": "2c",
+				"sessionName": "Atmospheric Chemistry and Aerosols",
+				"registrationNo": "NCPS2025/381",
+				"presenterName": "Mr. Aman Shrivas",
+				"abstractTitle": "Chemical characterization of Atmospheric Aerosols in the Gangotri Glacier Valley, NW Himalaya, India",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 27",
+				"sessionNo": "3a",
+				"sessionName": "Ocean-atmospheric Processes",
+				"registrationNo": "NCPS2025/111",
+				"presenterName": "Ms. Shreya Mehta",
+				"abstractTitle": "How effective is Ocean Alkalinity Enhancement as a Carbon Dioxide Removal method in the Indian Sector of the Southern Ocean?",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 28",
+				"sessionNo": "3a",
+				"sessionName": "Ocean-atmospheric Processes",
+				"registrationNo": "NCPS2025/164",
+				"presenterName": "Mr. Sidhesh Gajanan Borker",
+				"abstractTitle": "Dimethylsulfide dynamics in the Indian Sector of the Southern Ocean during the withdrawal phase of the austral summer 2025.",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 29",
+				"sessionNo": "3a",
+				"sessionName": "Ocean-atmospheric Processes",
+				"registrationNo": "NCPS2025/165",
+				"presenterName": "Mr. Soumyadeep Dutta",
+				"abstractTitle": "Characteristics of an annually recurring open-ocean polynya in the Southern Ocean",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 30",
+				"sessionNo": "3a",
+				"sessionName": "Ocean-atmospheric Processes",
+				"registrationNo": "NCPS2025/221",
+				"presenterName": "Mr. Jitender Singh",
+				"abstractTitle": "High-Resolution GHG observations over Southern Ocean: Results from cruise campaign SOE-12, Feb-March 2025",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 31",
+				"sessionNo": "3a",
+				"sessionName": "Ocean-atmospheric Processes",
+				"registrationNo": "NCPS2025/289",
+				"presenterName": "Ms. Cxynna S",
+				"abstractTitle": "Recurring eddies in the Southern Subtropical and Subantarctic frontal regions of the Indian sector of the Southern Ocean during austral summer",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 32",
+				"sessionNo": "3a",
+				"sessionName": "Ocean-atmospheric Processes",
+				"registrationNo": "NCPS2025/304",
+				"presenterName": "Dr. Vishnu Narayanan Nampoothiri S",
+				"abstractTitle": "Decadal variability and reassessment of the hydrography and water mass characteristics in the Indian Sector of Southern Ocean",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 33",
+				"sessionNo": "3a",
+				"sessionName": "Ocean-atmospheric Processes",
+				"registrationNo": "NCPS2025/312",
+				"presenterName": "Mr. Roni Johns Abraham",
+				"abstractTitle": "Role of mesoscale eddies in the warm water intrusion to the shelf regions of the Prydz Bay, Eastern Antarctica during Austral Summer",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 34",
+				"sessionNo": "3a",
+				"sessionName": "Ocean-atmospheric Processes",
+				"registrationNo": "NCPS2025/397",
+				"presenterName": "Ms. Alvia Begum",
+				"abstractTitle": "Past Ocean-Atmosphere CO₂ Exchange and SST Variability in the Indian Sector of the Southern Ocean",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 35",
+				"sessionNo": "3b",
+				"sessionName": "Biogeochemical Processes",
+				"registrationNo": "NCPS2025/32",
+				"presenterName": "Dr. Pooja Prabhakar Ghadi",
+				"abstractTitle": "Sea Ice Dynamics and SST Variability Around the Kerguelen Plateau: Insights from Diatom Records",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 36",
+				"sessionNo": "3b",
+				"sessionName": "Biogeochemical Processes",
+				"registrationNo": "NCPS2025/99",
+				"presenterName": "Mr. Sreerag",
+				"abstractTitle": "Inter-annual Variability in Environmental Forcing and Phytoplankton Community Structure in the Indian Sector of the Southern Ocean",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 37",
+				"sessionNo": "3b",
+				"sessionName": "Biogeochemical Processes",
+				"registrationNo": "NCPS2025/113",
+				"presenterName": "Mr. Sunil Kumar Padhi",
+				"abstractTitle": "Layers Beneath the Surface: Decoding Deep Chlorophyll Maxima in the Indian Sector of the Southern Ocean",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 38",
+				"sessionNo": "3b",
+				"sessionName": "Biogeochemical Processes",
+				"registrationNo": "NCPS2025/128",
+				"presenterName": "Mr. Ranjan Kumar Sahu",
+				"abstractTitle": "ADCP derived backscatter as a zooplankton proxy",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 39",
+				"sessionNo": "3b",
+				"sessionName": "Biogeochemical Processes",
+				"registrationNo": "NCPS2025/252",
+				"presenterName": "Mr. Boda Srinivas",
+				"abstractTitle": "Transported planktic foraminifera compromise high-latitude Mg/Ca thermometry",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 40",
+				"sessionNo": "3b",
+				"sessionName": "Biogeochemical Processes",
+				"registrationNo": "NCPS2025/310",
+				"presenterName": "Ms. Arya P Kumar",
+				"abstractTitle": "Role of Mesoscale Eddies in Modulating Nutrient Transport and Primary Productivity in the Indian Sector of the Southern Ocean (2010-2024)",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 41",
+				"sessionNo": "3b",
+				"sessionName": "Biogeochemical Processes",
+				"registrationNo": "NCPS2025/339",
+				"presenterName": "Ms. Nandini Raj",
+				"abstractTitle": "Particulate Organic Matter Dynamics of during a developing Under-Ice pelagic bloom in Prydz Bay, Antarctica",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 42",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedbacks and variability",
+				"registrationNo": "NCPS2025/52",
+				"presenterName": "Mr. Shubhajyoti Roy",
+				"abstractTitle": "Large Ozone Intrusions during Sudden Stratospheric Warmings on the Artic Enhance Ozone Radiative Forcing over South Asia",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 43",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedbacks and variability",
+				"registrationNo": "NCPS2025/95",
+				"presenterName": "Mr. Rahul Kumar Agrawal",
+				"abstractTitle": "Tracing soil organic carbon loss pathways in the Arctic and Himalayan permafrost regions using radiocarbon and stable carbon isotopes of soil CO2 and CH4",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 44",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedbacks and variability",
+				"registrationNo": "NCPS2025/103",
+				"presenterName": "Mr. Gurpreet Singh Virk",
+				"abstractTitle": "Global Dimethyl Sulfide Concentrations and Fluxes resilient to interannual climate modes",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 45",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedbacks and variability",
+				"registrationNo": "NCPS2025/123",
+				"presenterName": "Mr. Anurag Chaudhary",
+				"abstractTitle": "Interaction of Arctic Amplification with the modal variability of the\nannual mean Hadley cell on inter-annual timescales.",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 46",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedbacks and variability",
+				"registrationNo": "NCPS2025/136",
+				"presenterName": "Dr. Sourav Chatterjee",
+				"abstractTitle": "Variability of ocean heat content and marine heat waves in the Nordic Seas.",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 47",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedbacks and variability",
+				"registrationNo": "NCPS2025/177",
+				"presenterName": "Ms. Abhirami M",
+				"abstractTitle": "Assessing Future Climate Projections: An In-depth Analysis of CMIP6 Models on Indian Ocean Warming, Sea Surface Temperature Biases, and Precipitation Patterns",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 48",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedbacks and variability",
+				"registrationNo": "NCPS2025/211",
+				"presenterName": "Ms. Ayushi Udgata",
+				"abstractTitle": "Geomorphological Influence on Biogeochemical Variability in Antarctic Lake Sediments: Elemental Signatures from lakes of Schirmacher Oasis",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 49",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedbacks and variability",
+				"registrationNo": "NCPS2025/282",
+				"presenterName": "Ms. Roshni K S",
+				"abstractTitle": "Geochemical Insights into Productivity and Nutrient Utilization Variability Across Glacial-Interglacial Cycles in the Atlantic Sector of the Southern Ocean",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 50",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedbacks and variability",
+				"registrationNo": "NCPS2025/340",
+				"presenterName": "Mr. Ahammed Shereef Ms",
+				"abstractTitle": "Intraseasonal Warm Water Intrusions into an Arctic Fjord: Wintertime Dynamics in Kongsfjorden, Svalbard",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 51",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedbacks and variability",
+				"registrationNo": "NCPS2025/344",
+				"presenterName": "Ms. Rina Rani Palei",
+				"abstractTitle": "Microtextural Variations of Pyrite in Foraminiferal Tests: Indicators of Redox Shifts at the Sediment–Water Interface",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 52",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedbacks and variability",
+				"registrationNo": "NCPS2025/355",
+				"presenterName": "Ms. Tanuja",
+				"abstractTitle": "Climate Variability and Emerging Trends in the Beas Basin, Northwestern Himalayas",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 53",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedbacks and variability",
+				"registrationNo": "NCPS2025/356",
+				"presenterName": "Mr. Swadesh Mohapatra",
+				"abstractTitle": "Teleconnecting the Poles to the Tropics: SAM-Mascarine High Coupling and Indian Monsoon Variability",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 54",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedbacks and variability",
+				"registrationNo": "NCPS2025/389",
+				"presenterName": "Dr. Km Ajayeta Rathi",
+				"abstractTitle": "From Bloom to Decline: Tracking Primary Productivity in Arctic Kongsfjorden",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 55",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedbacks and variability",
+				"registrationNo": "NCPS2025/409",
+				"presenterName": "Ms. Kruttika Mohapatra",
+				"abstractTitle": "Dissolved Sulfur isotopic composition of the Brahmaputra river system: A time-series study",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 56",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/33",
+				"presenterName": "Ms. Anoosha",
+				"abstractTitle": "Reconstructing Climate and Ecology Through Diatom Analysis: A Micro to Macro Approach",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 57",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/34",
+				"presenterName": "Dr. Thena T",
+				"abstractTitle": "Volcanic Forcing and Ocean Response: Sedimentary and SST Signals of Subpolar North Atlantic Climate Variability during the Mid-Pleistocene",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 58",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/60",
+				"presenterName": "Mr. Rohit Thangjam",
+				"abstractTitle": "A ~2500 years record of climate events reflected in high Arctic fjord sediment and its probable connection to human societal changes globally",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 59",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/100",
+				"presenterName": "Mr. Uday Sharma",
+				"abstractTitle": "Glacio-fluvial landform evolution in transitional climatic settings of Spiti basin, NW Himalaya",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 60",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/144",
+				"presenterName": "Dr. Sreevidya Edayiliam",
+				"abstractTitle": "Late Quaternary frontal dynamics and paleoproductivity changes in the Indian Sector of the Southern Ocean inferred from planktonic foraminiferal assemblages",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 61",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/158",
+				"presenterName": "Mr. Ghulam Rabbani",
+				"abstractTitle": "Reconstruction of East Antarctic Iceâ€‘Sheet Dynamics through Sediment Provenance Studies using Radiogenic Isotope Records",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 62",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/238",
+				"presenterName": "Ms. Aditi Nautiyal",
+				"abstractTitle": "Sea-Surface temperatures in the Indian Polar Front Zone of the Southern Ocean for the last 40,000 years",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 63",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/274",
+				"presenterName": "Ms. Stuti Jain",
+				"abstractTitle": "Four Century Record of Forest-Stand Structure and Tree-line Dynamics in Kashmir, Western Himalayas",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 64",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/280",
+				"presenterName": "Ms. Khushboo Kumari",
+				"abstractTitle": "A sea-ice history of Southern Ocean since the last glacial-interglacial cycle",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 65",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/284",
+				"presenterName": "Mr. Biswaranjan Jena",
+				"abstractTitle": "Multi-Proxy Evidence of Paleoenvironmental Shifts Driven by Nutrient Supply Variability and Glacial Cycles in Baffin Bay: Insights from IODP Expedition 400 Sediments",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 66",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/285",
+				"presenterName": "Ms. Sakshi Mishra",
+				"abstractTitle": "Paleoenvironment Changes during Late Pleistocene: Insights from Geochemical Proxies IODP 400 Site U1604, Northwest Greenland",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 67",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/327",
+				"presenterName": "Ms. Sharmila Sherin Vm",
+				"abstractTitle": "Antarctic Influence on Tropical Indian Ocean SSTs During Heinrich Stadials",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 68",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/331",
+				"presenterName": "Dr. Mohamad Nuruzzama",
+				"abstractTitle": "Investigating global climate signals in Antarctic lacustrine archives: A 25,000-year record from Schirmacher Oasis",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 69",
+				"sessionNo": "4c",
+				"sessionName": "Climate Change and Impact in Polar Regions",
+				"registrationNo": "NCPS2025/39",
+				"presenterName": "Dr. Biswajit Roy",
+				"abstractTitle": "Macroalgal growth in Arctic fjords and its impact in carbon dynamics under recent warming trends",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 70",
+				"sessionNo": "4c",
+				"sessionName": "Climate Change and Impact in Polar Regions",
+				"registrationNo": "NCPS2025/77",
+				"presenterName": "Ms. Souhitya Pattanayak",
+				"abstractTitle": "Relative influence of Southern Annular Mode and Zonal Wavenumber 3 on Antarctic Surface Temperature",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 71",
+				"sessionNo": "4c",
+				"sessionName": "Climate Change and Impact in Polar Regions",
+				"registrationNo": "NCPS2025/101",
+				"presenterName": "Mr. Sankirna Devidas Joge",
+				"abstractTitle": "Long-term seasonal changes in Dimethyl sulfide (DMS) concentrations for the Arctic",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 72",
+				"sessionNo": "4c",
+				"sessionName": "Climate Change and Impact in Polar Regions",
+				"registrationNo": "NCPS2025/112",
+				"presenterName": "Mr. Deva Jefflin A R",
+				"abstractTitle": "Evaluating Glacier Mass Loss in the Chandra Basin: Field-Climate Data vs. Spatial Modeling Techniques",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 73",
+				"sessionNo": "4c",
+				"sessionName": "Climate Change and Impact in Polar Regions",
+				"registrationNo": "NCPS2025/115",
+				"presenterName": "Mr. Nandakishore Menon",
+				"abstractTitle": "CHNS-Based Sediment Chemistry as a Proxy for Antarctic Climate Reconstruction: A Case Study from the Larsemann Hills",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 74",
+				"sessionNo": "4c",
+				"sessionName": "Climate Change and Impact in Polar Regions",
+				"registrationNo": "NCPS2025/145",
+				"presenterName": "Ms. Athulya R",
+				"abstractTitle": "Assessing the Impact of Warming on Arctic Precipitation Using Pseudo-Global Warming Experiments with Polar WRF",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 75",
+				"sessionNo": "4c",
+				"sessionName": "Climate Change and Impact in Polar Regions",
+				"registrationNo": "NCPS2025/241",
+				"presenterName": "Ms. Anirjita Das",
+				"abstractTitle": "Role of ocean and atmospheric processes on mixed layer depth variability in the Arctic between 2000 - 2023",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 76",
+				"sessionNo": "4c",
+				"sessionName": "Climate Change and Impact in Polar Regions",
+				"registrationNo": "NCPS2025/243",
+				"presenterName": "Ms. Rahna Ramesh. T",
+				"abstractTitle": "Holocene Black carbon records from Pup Lagoon Lake sediments of East Antarctica and evidence for paleofire",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 77",
+				"sessionNo": "4c",
+				"sessionName": "Climate Change and Impact in Polar Regions",
+				"registrationNo": "NCPS2025/291",
+				"presenterName": "Ms. Rachana Subba",
+				"abstractTitle": "Temporal Variability in the δ¹³C Signature of Atmospheric CO₂ in the Indian Sector of the Southern Ocean",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 78",
+				"sessionNo": "4c",
+				"sessionName": "Climate Change and Impact in Polar Regions",
+				"registrationNo": "NCPS2025/298",
+				"presenterName": "Mr. Devendra Kumar Dubey",
+				"abstractTitle": "The role of the Amundsen Sea Blocking on West Antarctic climate",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 79",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/47",
+				"presenterName": "Ms. Seerat Magray",
+				"abstractTitle": "Remote sensing-based assessment of albedo changes from 2001-2022 on benchmark glaciers in western Himalaya, India using Google Earth Engine: implications on glacier mass loss",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 80",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/110",
+				"presenterName": "Dr. Aditya Mishra",
+				"abstractTitle": "Estimating aerosol induced reduction in snow cover days over Indian Himalayas",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 81",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/134",
+				"presenterName": "Ms. Shruti Singh",
+				"abstractTitle": "Recent Volcanic eruption signatures from the two coastal ice rises in East Antarctica",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 82",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/140",
+				"presenterName": "Dr. Anirudha Mahagaonkar",
+				"abstractTitle": "Katabatic Winds and Antarctic Subsurface Thermal Dynamics: Insights from a Decade of Thermistor Measurements",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 83",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/146",
+				"presenterName": "Mr. Shivam Sundram",
+				"abstractTitle": "Tracing lead (Pb) sources and transport to East Antarctica using Pb concentration and Isotope Analysis of Surface Snow Cores",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 84",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/150",
+				"presenterName": "Mr. Ishtiaq Ahmed",
+				"abstractTitle": "Reconstruction of glacier evolution and Post-Little Ice Age Glacier Recession in the Upper Chenab Basin, Lahaul region, NW Himalaya, India.",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 85",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/185",
+				"presenterName": "Ms. Sapna Azad",
+				"abstractTitle": "Long-Term Mass Balance Assessment of the Lambert Glacier-Amery Ice Shelf Basin in East Antarctica (2009-2023) using Input Output Method.",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 86",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/206",
+				"presenterName": "Mr. Durgesh Dwivedi",
+				"abstractTitle": "Glacier Ice Thickness Estimation Using Surface Velocity and Slope Parameters: A Case Study of the Shalang Glacier, Central Himalaya",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 87",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/208",
+				"presenterName": "Dr. Om Kumar",
+				"abstractTitle": "Retreating Hindu Kush Himalaya glaciers, permafrost thawing and past and present carbon climate feedback",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 88",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/237",
+				"presenterName": "Ms. Gopika Das K",
+				"abstractTitle": "Volumetric seasonal evolution of supraglacial lakes on the Greenland Ice Sheet.",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 89",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/257",
+				"presenterName": "Mr. Ajay Godara",
+				"abstractTitle": "Monitoring Geodetic Mass Balance through UAV based Ultra High-Resolution Topography Data Near Schirmacher Oasis, East Antarctica",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 90",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/287",
+				"presenterName": "Ms. Aleena Shajan",
+				"abstractTitle": "Grain Size Distribution Studies and Heavy Mineral Studies of Till Deposits from Princess Elizabath land East Antarctica",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 91",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/299",
+				"presenterName": "Mr. Prankur Sharma",
+				"abstractTitle": "Development of a model to estimate snow depth in the Indian Himalayas using polarimetric SAR data",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 92",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/313",
+				"presenterName": "Ms. Rooma",
+				"abstractTitle": "Eastern Himalayan Retreat: Role of Energy Flux and Climate Variability, Past Trends to Future Outlook",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 93",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/325",
+				"presenterName": "Ms. Arya A R",
+				"abstractTitle": "Long-term glacier mass balance estimation of Baspa glaciers, Himachal Pradesh",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 94",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/328",
+				"presenterName": "Mr. Pawan Singh",
+				"abstractTitle": "Short-Term Monitoring Of Glacier Activities Using Terrestrial Time-Lapse Imagery At Drang Drung Glacier, Western Himalaya",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 95",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/380",
+				"presenterName": "Mr. Adarsh Padhi",
+				"abstractTitle": "Multi-decadal snow cover variability in the Gangotri and Triloki basins: a comparative glacio-hydrological perspective.",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 96",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/48",
+				"presenterName": "Ms. Sakshi Mankotia",
+				"abstractTitle": "Long Term Temperature and Precipitation Trend and Glacier Mass Balance Variations in Suru Sub Basin, Western Himalayas",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 97",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/109",
+				"presenterName": "Mr. Nandu Krishnan",
+				"abstractTitle": "Assessment of Avalanche Hazard from Hanging Glaciers in the Uttarakhand Himalaya: Regional Inventory, Dynamic Flow Modelling, and Exposure Analysis",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 98",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/122",
+				"presenterName": "Mr. Umar Faruque",
+				"abstractTitle": "Differing velocities of two neighbouring glaciers in Kumaun Himalaya: Impact of climatic and non-climatic drivers",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 99",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/126",
+				"presenterName": "Mr. Ravindra Kumar",
+				"abstractTitle": "A Fully Automated Multi-Data Approach for Monitoring Glacial Lake Dynamics in High Mountain Asia",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 100",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/149",
+				"presenterName": "Mr. Talawar Raghavendra Chandrappa",
+				"abstractTitle": "Assessment of Water Storage Variability in the Chandra Basin, Western Himalaya using Reanalysis Data",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 101",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/220",
+				"presenterName": "Mr. Subhranil Mustafi",
+				"abstractTitle": "GLDeepNet+: A U-Net-Based Deep Learning Framework for Multi-source Glacial Lake Mapping",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 102",
+				"sessionNo": "5b",
+				"sessionName": "GlacE130:E139ier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/224",
+				"presenterName": "Mr. Karthik C B",
+				"abstractTitle": "Surface elevation changes and melt patterns of debris-covered Batal Glacier in the Western Himalaya",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 103",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/245",
+				"presenterName": "Mr. Debapriya Chakraborty",
+				"abstractTitle": "Multi-Modal monitoring and analysis of Flood Pathways for Glacial Lake Outburst",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 104",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/259",
+				"presenterName": "Mr. Pradeep Srinivasalu",
+				"abstractTitle": "Impact of Glacier and Snow Changes on Runoff in the Parvati Basin Using a Distributed Hydrological Model",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 105",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/273",
+				"presenterName": "Mr. Abishek Thamizhmaran",
+				"abstractTitle": "SAR-Based Snow Cover Mapping over Gangotri Glacier Using Polarimetric Descriptors with Validation from Normalized Difference Snow Index (NDSI)",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 106",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/311",
+				"presenterName": "Mr. Shivang Alok",
+				"abstractTitle": "Volume estimation of glaciers in Alaknanda sub-basin",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 107",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/335",
+				"presenterName": "Mr. Shashi Kant Rai",
+				"abstractTitle": "Geomorphic processes in an unreported GLOF cascade and past avalanches in the Warwan basin, Jammu and Kashmir, Western Himalaya",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 108",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/372",
+				"presenterName": "Dr. Sandeep Kumar Mondal",
+				"abstractTitle": "Investigating Zemu Glacier in the Sikkim Himalayas: A Satellite Remote Sensing Based Approach",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 109",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/391",
+				"presenterName": "Ms. Simran Kashyap",
+				"abstractTitle": "Length Change of Selected Benchmark Glaciers in the Indian Himalaya",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 110",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/41",
+				"presenterName": "Dr. Girija Kalyani Burada",
+				"abstractTitle": "Tracking the Cracks: Insights into Sea Ice Deformation",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 111",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/55",
+				"presenterName": "Ms. Janki Kanzariya",
+				"abstractTitle": "The impact of atmospheric heat fluxes in the recent decade (2015-2022) Sea Surface Temperature warming during Austral Summer in the Antarctic regions.",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 112",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/163",
+				"presenterName": "Ms. Swathi M",
+				"abstractTitle": "The record low Antarctic sea ice extent of 2023: The role of ocean and atmospheric factors",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 113",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/301",
+				"presenterName": "Dr. Tariq Ejaz",
+				"abstractTitle": "Increasing Weddell Sea Ice variability in recent decades triggered by high-frequency Pacific Oscillations",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 114",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/303",
+				"presenterName": "Mr. Aravind Manikandan M K",
+				"abstractTitle": "Interannual variability of Landfast-sea-ice in the Prydz Bay region of East Antarctica",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 115",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/323",
+				"presenterName": "Ms. Kshitija Shrimant Suryawanshi",
+				"abstractTitle": "Sea ice extremes in the Ross Sea during winter 2023: Role of ocean-atmospheric forcing",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 116",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/336",
+				"presenterName": "Mr. Sathish Kashaboina",
+				"abstractTitle": "Extreme temperature events and its impact on Antarctic heat waves",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 117",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/350",
+				"presenterName": "Mr. Jeebanjyoti Swain",
+				"abstractTitle": "Formation of an open-ocean polynya in the eastern Antarctic region: Insights from hydrographic observations, remote sensing, and reanalysis data",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 118",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/354",
+				"presenterName": "Mr. Suraj Ravindran",
+				"abstractTitle": "Subseasonal to Seasonal forecasting of Arctic sea ice using NCMRWF seamless modeling system.",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 119",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/360",
+				"presenterName": "Dr. Ashwita Chouksey",
+				"abstractTitle": "Teleconnection between Antarctic Sea Ice and the Indian Summer Monsoon",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 120",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/393",
+				"presenterName": "Ms. Akshaya Muraleedharan V",
+				"abstractTitle": "Sea-Ice Concentration in Barents-Kara sea region, Arctic during 2023-24 winter",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 121",
+				"sessionNo": "6b",
+				"sessionName": "Sea-ice modelling and observations",
+				"registrationNo": "NCPS2025/53",
+				"presenterName": "Ms. Juhi Yadav",
+				"abstractTitle": "Teleconnections between Arctic sea ice and Indian Summer Monsoon Rainfall: Observational and Model Perspectives",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 122",
+				"sessionNo": "6b",
+				"sessionName": "Sea-ice modelling and observations",
+				"registrationNo": "NCPS2025/66",
+				"presenterName": "Ms. Anushka Sunil",
+				"abstractTitle": "Role of Major Climate Modes on Arctic Sea Ice Dynamics",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 123",
+				"sessionNo": "6b",
+				"sessionName": "Sea-ice modelling and observations",
+				"registrationNo": "NCPS2025/91",
+				"presenterName": "Mr. Ajay B",
+				"abstractTitle": "Storm-induced changes in thermal and physical properties of sea ice: A Modelling and Observational Study",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 124",
+				"sessionNo": "6b",
+				"sessionName": "Sea-ice modelling and observations",
+				"registrationNo": "NCPS2025/209",
+				"presenterName": "Ms. Aswathi Das M. T.",
+				"abstractTitle": "An Ocean–Sea Ice–Ice Shelf Coupled Numerical Model for Studying Coastal Ocean Processes in Prydz Bay, East Antarctica",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 125",
+				"sessionNo": "7a",
+				"sessionName": "Planktons: climatological and ecological perspectives",
+				"registrationNo": "NCPS2025/198",
+				"presenterName": "Ms. Pratiksha Dattatraya Deshmukh",
+				"abstractTitle": "Interplay between bacterial communities and summer phytoplankton bloom during the melting phase of land-fast sea ice in Prydz Bay, East Antarctica",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 126",
+				"sessionNo": "7a",
+				"sessionName": "Planktons: climatological and ecological perspectives",
+				"registrationNo": "NCPS2025/240",
+				"presenterName": "Ms. Dhuhsana",
+				"abstractTitle": "Coccolithophore ecology and biogeography in the South West Atlantic Ocean.",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 127",
+				"sessionNo": "7a",
+				"sessionName": "Planktons: climatological and ecological perspectives",
+				"registrationNo": "NCPS2025/296",
+				"presenterName": "Ms. Anna Maria Mathews",
+				"abstractTitle": "Distribution of Pico-phytoplankton (cyanobacteria) in Arctic and Southern Ocean Polar Ecosystem",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 128",
+				"sessionNo": "7a",
+				"sessionName": "Planktons: climatological and ecological perspectives",
+				"registrationNo": "NCPS2025/306",
+				"presenterName": "Mr. Fazil Rahiman",
+				"abstractTitle": "Biogeochemical Tracers of Organic Matter in Arctic Fjord Sediments",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 129",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/15",
+				"presenterName": "Dr. Ashok Jagtap",
+				"abstractTitle": "Cold-adapted Bioactive compounds from Arctic macroalgae: Emerging Bioprospecting Resources",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 130",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/26",
+				"presenterName": "Ms. Ujjaini Basu",
+				"abstractTitle": "Ecosystem Responses to Atlantification: A Foraminiferal Perspective from Krossfjorden, Svalbard",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 131",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/114",
+				"presenterName": "Dr. Pratika Singh",
+				"abstractTitle": "In Silico Exploration of Diatom ISIP and Microbial Siderophore Interactions: Iron Tug-of-War in the Southern Ocean",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 132",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/265",
+				"presenterName": "Mr. Soumya Subhra Baishnab",
+				"abstractTitle": "Influence of environmental parameters in modulating the species and trait composition of  meiobenthic population in high Arctic fjords: unveiling through hierarchical modeling",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 133",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/290",
+				"presenterName": "Ms. Haripriya T K",
+				"abstractTitle": "Spatial Distribution and Ecological Implications of Heavy Metals in Surface Sediments of Schirmacher Hills Lakes, East Antarctica",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 134",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/307",
+				"presenterName": "Ms. Snigdha Bhaumik",
+				"abstractTitle": "The Signature of Evolution: Phylogenetic Signal and Functional Ecology of Arctic Macrobenthos",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 135",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/309",
+				"presenterName": "Ms. Sanya Pandoh",
+				"abstractTitle": "Organic Matter Characterization of Terrestrial Soil and Sediments near Kongsfjorden, Svalbard (Arctic)",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 136",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/317",
+				"presenterName": "Ms. Archana Singh",
+				"abstractTitle": "Understanding Organic Carbon Sources and Fate in a Rapidly Changing Arctic Fjord System",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 137",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/337",
+				"presenterName": "Mr. Jayakrishnan M",
+				"abstractTitle": "Exploring Cryosphere bacteria for Plant growth promotion and Disease Control",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 138",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/341",
+				"presenterName": "Ms. Athira Menon T",
+				"abstractTitle": "Invisible Drivers of Change: Viruses in Polar Ecosystems and Their Climate Interactions",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 139",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/6",
+				"presenterName": "Ms. Kavya K B",
+				"abstractTitle": "Discovery of Potential Chemotherapeutic Agents from Actinomycetes Isolated from the Arctic Kongsfjord",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 140",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/30",
+				"presenterName": "Ms. Shwetakshi Mishra",
+				"abstractTitle": "Characterizing the Arctic Samples- A Predictive Approach to Detect Occurrence of Biohydrogen Producing Microbes",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 141",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/50",
+				"presenterName": "Mr. Rajdeep Shaw",
+				"abstractTitle": "Antarctic Bacterial Extracellular Polysaccharide Coating Enhances the Shelf Life of Tomato fruit after post-harvesting",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 142",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/121",
+				"presenterName": "Dr. Aritri Sanyal",
+				"abstractTitle": "Insights into ecosystem development in Antarctic cryoconite holes",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 143",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/142",
+				"presenterName": "Mr. Rantim Bhattacharjee",
+				"abstractTitle": "Optimization and Characterization of Bacterial Siderophores from the Indian Sector of the Southern Ocean",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 144",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/179",
+				"presenterName": "Ms. Aanchal Chauhan",
+				"abstractTitle": "Comparative Analysis of EPS-Mediated Biofilm Formation on Glass and Plastic Surfaces from Polar Bacterial Isolates",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 145",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/236",
+				"presenterName": "Ms. Anju Chalari",
+				"abstractTitle": "Manganese Enrichment Alters Benthic Bacterial Community Composition in Arctic Fjord Sediments",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 146",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/253",
+				"presenterName": "Mr. Shekar Babu Kumbha",
+				"abstractTitle": "Unveiling the Cryoprotective Potential of Antarctic Marine Sediment Bacteria",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 147",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/320",
+				"presenterName": "Mr. Vishal Kumar",
+				"abstractTitle": "Understanding Microbial Lipid (GDGT and 3-OH FAs) Responses Across Arctic Ecological Gradients",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 148",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/326",
+				"presenterName": "Mr. Sai Mahesh Kumar S",
+				"abstractTitle": "Diversity and Bioprospecting of Marine Bacteria from Ny-Ålesund- the High Arctic Region",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 149",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/334",
+				"presenterName": "Ms. Farsana A",
+				"abstractTitle": "Arctic actinomycetes as a novel source of L-asparaginase with relevance to food safety and cancer therapy",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 150",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/370",
+				"presenterName": "Ms. Akhila A",
+				"abstractTitle": "Unveiling the Ecological Roles of Novel Microbial Species in Antarctic\nAquatic Ecosystems: Implications for Climate Change",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 151",
+				"sessionNo": "7d",
+				"sessionName": "Environmental Monitoring and Assessment",
+				"registrationNo": "NCPS2025/57",
+				"presenterName": "Ms. Saritha V K",
+				"abstractTitle": "PFAS in the Arctic Fjords and the Terrestrial Environment of Ny-Ãlesund, Svalbard",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 152",
+				"sessionNo": "7d",
+				"sessionName": "Environmental Monitoring and Assessment",
+				"registrationNo": "NCPS2025/143",
+				"presenterName": "Dr. Nishant Jain",
+				"abstractTitle": "Air quality monitoring around the Indian Antarctica research stations",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 153",
+				"sessionNo": "7d",
+				"sessionName": "Environmental Monitoring and Assessment",
+				"registrationNo": "NCPS2025/190",
+				"presenterName": "Ms. Vaishnavi Dixit",
+				"abstractTitle": "Unveiling hidden benthic foraminiferal diversity in the Indian Sector of the Southern Ocean (ISSO): insights from eDNA metabarcoding studies",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 154",
+				"sessionNo": "7d",
+				"sessionName": "Environmental Monitoring and Assessment",
+				"registrationNo": "NCPS2025/271",
+				"presenterName": "Ms. Ancy C Stoy",
+				"abstractTitle": "A Pocket-Sized Tool for Polar Watch: Integrating Mini Secchi Disk, Forel-Ule Colour Scale, and Citizen Science for Water Quality Monitoring in Polar Environments",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 155",
+				"sessionNo": "7d",
+				"sessionName": "Environmental Monitoring and Assessment",
+				"registrationNo": "NCPS2025/361",
+				"presenterName": "Dr. Siddhartha Sarkar",
+				"abstractTitle": "Black carbon in Antarctic lakes: Distribution and its stable isotopic composition",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 156",
+				"sessionNo": "8a",
+				"sessionName": "Engineering and Infrastructure for Polar Regions",
+				"registrationNo": "NCPS2025/135",
+				"presenterName": "Mr. Sarabjeet Singh Chhabra",
+				"abstractTitle": "Application of Artificial Intelligence (AI) in Arctic Expedition Logistics",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 157",
+				"sessionNo": "8a",
+				"sessionName": "Engineering and Infrastructure for Polar Regions",
+				"registrationNo": "NCPS2025/199",
+				"presenterName": "Dr. Pramod Bhaiyasaheb Shinde",
+				"abstractTitle": "Development and Deployment of an Automatic Snow Gauge System for Accurate Snowfall Measurement in North India",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 158",
+				"sessionNo": "8a",
+				"sessionName": "Engineering and Infrastructure for Polar Regions",
+				"registrationNo": "NCPS2025/416",
+				"presenterName": "Dr. Prasad Vinayak Patil",
+				"abstractTitle": "Underwater Robotics in Polar Regions: Technologies and Applications",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 159",
+				"sessionNo": "8c",
+				"sessionName": "Health, Safety, and Human Factors in Polar Operations",
+				"registrationNo": "NCPS2025/116",
+				"presenterName": "Ms. Ranjita Behera",
+				"abstractTitle": "Psychological Resilience in Extreme Environments: Managing Mental Health on Polar Expeditions",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 160",
+				"sessionNo": "8d",
+				"sessionName": "Governance, Policy, and International Cooperation",
+				"registrationNo": "NCPS2025/279",
+				"presenterName": "Ms. Arti Kumari",
+				"abstractTitle": "Arctic Governance in a Multipolar World: Russia's Role and India's Aspirations",
+				"day": "Day 1"
+			  },
+			  {
+				"boardNo": "P.B. 1",
+				"sessionNo": "1a",
+				"sessionName": "Geochronology, Geochemistry and Petrology",
+				"registrationNo": "NCPS2025/175",
+				"presenterName": "Mr. Akash Kumar Pandey",
+				"abstractTitle": "Lithological interpretation of sub ice terrain of Princess Elizabeth Land, East Antarctica through englacial rock fragments",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 2",
+				"sessionNo": "1a",
+				"sessionName": "Geochronology, Geochemistry and Petrology",
+				"registrationNo": "NCPS2025/275",
+				"presenterName": "Ms. Rashmi Saini",
+				"abstractTitle": "Dronning Maud Land links to East African Orogeny and TOAST: A review from Tectometamorphic process, Geochronological and Geophysical perspective",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 3",
+				"sessionNo": "1a",
+				"sessionName": "Geochronology, Geochemistry and Petrology",
+				"registrationNo": "NCPS2025/394",
+				"presenterName": "Mr. Ali Habib Alvi",
+				"abstractTitle": "Microscale Geochemical Variability in Seamount-Top Polymetallic Nodules from the West Sewel Ridge, Andaman Sea",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 4",
+				"sessionNo": "1b",
+				"sessionName": "Crustal Evolution: Insight from Recent Geophysical and Geological Investigations",
+				"registrationNo": "NCPS2025/353",
+				"presenterName": "Ms. Nirmita Chaudhari",
+				"abstractTitle": "Blue Ice Moraines (BIMs) dating: a non-conventional proxy for understanding the ice sheet stability in Antarctica and sub-ice geology",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 5",
+				"sessionNo": "1c",
+				"sessionName": "Geodesy and geodynamics",
+				"registrationNo": "NCPS2025/293",
+				"presenterName": "Mr. Avirajsinh Jadav",
+				"abstractTitle": "Rapid Ice Mass Loss from the Lambert Glacier-Amery Ice Shelf System through Meltwater Pulse 1A and the Early Holocene",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 6",
+				"sessionNo": "1d",
+				"sessionName": "Antarctic Geological Evolution and GeoEAIS",
+				"registrationNo": "NCPS2025/203",
+				"presenterName": "Mr. Sandro Chatterjee",
+				"abstractTitle": "Mid-Neoproterozoic extension in the Larsemann Hills, East Antarctica: Tectonic constraints on Indo-Antarctic correlation in Rodinia",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 7",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/82",
+				"presenterName": "Mr. Sunil Kumar",
+				"abstractTitle": "Auroral Dynamics linked to Phases of Substorm and their Implication for\nRadio Wave Propagation",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 8",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/139",
+				"presenterName": "Mr. Shubham Jigneshbhai Mehta",
+				"abstractTitle": "Quantifying Polar Ionospheric TEC Response to Geomagnetic Storms: Exploring Seasonal and Latitudinal Dependencies",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 9",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/151",
+				"presenterName": "Dr. Nilesh Chauhan",
+				"abstractTitle": "A Compact All-Sky Camera System for Auroral Monitoring: Development and Performance Assessment",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 10",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/160",
+				"presenterName": "Dr. Sumanjit Chakraborty",
+				"abstractTitle": "On the magnetic field variations over the Antarctic and Arctic regions during two extreme geomagnetic storms of 2024",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 11",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/173",
+				"presenterName": "Dr. Alok Kumar Ranjan",
+				"abstractTitle": "Latitudinal Distribution of Thermospheric Nitric Oxide (NO) Infrared Radiative Cooling During May and October 2024 Geomagnetic Storms",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 12",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/212",
+				"presenterName": "Mr. Deepak S",
+				"abstractTitle": "EMIC wave -driven energetic particle precipitation during the recovery phase of a geomagnetic storm",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 13",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/251",
+				"presenterName": "Mr. Govind Narayanan K",
+				"abstractTitle": "On the response of the mesopause region over an Indian Antarctic station Bharati to the geomagnetic storm of 23-24 March 2023",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 14",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/261",
+				"presenterName": "Dr. Kshitiz Upadhyay",
+				"abstractTitle": "Storm-Time Dynamics of Subauroral Polarization Streams and Their Coupling Between High and Mid-Latitude Ionosphere During Solar Cycle 25",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 15",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/269",
+				"presenterName": "Dr. Jayanta Kumar Behera",
+				"abstractTitle": "High-Speed Solar Wind Events and Their Impact on Cosmic Noise Absorption: Local Time Variation and Long-Term Climate Relevance at High Latitudes",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 16",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/295",
+				"presenterName": "Mr. Siddhant",
+				"abstractTitle": "Greenland Sea Ice Decline and Its Linkages to Hindu Kush Monsoon Precipitation: Role of Arctic Oscillation, Indian Ocean SSTs, and Remote Teleconnections",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 17",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/379",
+				"presenterName": "Mr. Gaurav Verma",
+				"abstractTitle": "Ionospheric TEC Variability and Phase Scintillation Response over Antarctica during Geomagnetic Storms of 2012.",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 18",
+				"sessionNo": "2a",
+				"sessionName": "Solar-terrestrial Interaction Studies",
+				"registrationNo": "NCPS2025/410",
+				"presenterName": "Prof. Sunil Sukumaran Poikayil",
+				"abstractTitle": "Surface deformation and Lamb Wave characteristics associated to 15 January 2022 Hunga Tonga Volcanic Eruption",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 19",
+				"sessionNo": "2b",
+				"sessionName": "Weather and Climate",
+				"registrationNo": "NCPS2025/75",
+				"presenterName": "Ms. Chittella Sai Prabala Swetha",
+				"abstractTitle": "Radiosonde measurements and Polar WRF simulations of low-level wind jets in the Amundsen Sea Embayment, West Antarctica",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 20",
+				"sessionNo": "2b",
+				"sessionName": "Weather and Climate",
+				"registrationNo": "NCPS2025/81",
+				"presenterName": "Mr. Vivek Kumar",
+				"abstractTitle": "Evaluation of ERA5 and MERRA2 Reanalysis Data Accuracy using Antarctic Upper-Air Observations at Bharati Station",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 21",
+				"sessionNo": "2b",
+				"sessionName": "Weather and Climate",
+				"registrationNo": "NCPS2025/107",
+				"presenterName": "Dr. Reetambhara Dutta",
+				"abstractTitle": "Signature of Sudden Stratospheric Warming in the Polar and its Antipodal UMLT region",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 22",
+				"sessionNo": "2b",
+				"sessionName": "Weather and Climate",
+				"registrationNo": "NCPS2025/127",
+				"presenterName": "Mr. Lekhraj Saini",
+				"abstractTitle": "Arctic Precipitation: New insights and statistics from long term observations at Ny-Ålesund",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 23",
+				"sessionNo": "2b",
+				"sessionName": "Weather and Climate",
+				"registrationNo": "NCPS2025/232",
+				"presenterName": "Ms. Shrayasi Samanta",
+				"abstractTitle": "Accelerating Greenland Ice Sheet Melt and its impact on South Asian Summer Monsoon",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 24",
+				"sessionNo": "2b",
+				"sessionName": "Weather and Climate",
+				"registrationNo": "NCPS2025/302",
+				"presenterName": "Mr. Sumesh R K",
+				"abstractTitle": "Unveiling the Snowfall Microphysics in the Schirmacher Oasis, Antarctica: Initial Observations and Insights",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 25",
+				"sessionNo": "2b",
+				"sessionName": "Weather and Climate",
+				"registrationNo": "NCPS2025/345",
+				"presenterName": "Mr. Nishant Gautam",
+				"abstractTitle": "North Eurasian Soil Moisture as a Potential Predictor of Indian Summer Monsoon Rainfall in a changing Climate",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 26",
+				"sessionNo": "2b",
+				"sessionName": "Weather and Climate",
+				"registrationNo": "NCPS2025/346",
+				"presenterName": "Mr. Deepak",
+				"abstractTitle": "Influence of Arctic Oscillation on Wintertime Air Pollution Over Northern India: Exploring Teleconnections and Aerosol Dynamics",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 27",
+				"sessionNo": "2b",
+				"sessionName": "Weather and Climate",
+				"registrationNo": "NCPS2025/383",
+				"presenterName": "Mr. Pankaj Soni",
+				"abstractTitle": "Surface and Upper-Air Meteorological Monitoring at Bharati Station, Antarctica: Observations from the 41st Indian Scientific Expedition",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 28",
+				"sessionNo": "2c",
+				"sessionName": "Atmospheric Chemistry and Aerosols",
+				"registrationNo": "NCPS2025/36",
+				"presenterName": "Mr. Ritesh Kumar",
+				"abstractTitle": "Investigation of transport pathways of Black Carbon to the Arctic",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 29",
+				"sessionNo": "2c",
+				"sessionName": "Atmospheric Chemistry and Aerosols",
+				"registrationNo": "NCPS2025/87",
+				"presenterName": "Ms. Anjali Sathyanath",
+				"abstractTitle": "What drove the high Total Column Ozone event in the Arctic in March 2024?",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 30",
+				"sessionNo": "2c",
+				"sessionName": "Atmospheric Chemistry and Aerosols",
+				"registrationNo": "NCPS2025/104",
+				"presenterName": "Ms. Sandhya Singh",
+				"abstractTitle": "Atmospheric Trace Gases and Cloud Condensation Nuclei in Southern Ocean Marine Boundary Layer",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 31",
+				"sessionNo": "2c",
+				"sessionName": "Atmospheric Chemistry and Aerosols",
+				"registrationNo": "NCPS2025/138",
+				"presenterName": "Dr. Munmun Chakarvorty",
+				"abstractTitle": "Source fingerprinting of atmospheric dust based on mineralogy, major and rare earth element geochemistry of leaf-dust sediments collected in parts of   Indo-Gangetic plain: An exclusive domain for interfluve sediment mixing",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 32",
+				"sessionNo": "2c",
+				"sessionName": "Atmospheric Chemistry and Aerosols",
+				"registrationNo": "NCPS2025/376",
+				"presenterName": "Pranali Laxman Thakur",
+				"abstractTitle": "Rainfall related Gamma ray enhancement observed at Arctic",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 33",
+				"sessionNo": "2c",
+				"sessionName": "Atmospheric Chemistry and Aerosols",
+				"registrationNo": "NCPS2025/381",
+				"presenterName": "Mr. Aman Shrivas",
+				"abstractTitle": "Chemical characterization of Atmospheric Aerosols in the Gangotri Glacier Valley, NW Himalaya, India",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 34",
+				"sessionNo": "3a",
+				"sessionName": "Ocean-atmospheric Processes",
+				"registrationNo": "NCPS2025/88",
+				"presenterName": "Dr. Shailesh Pednekar",
+				"abstractTitle": "Intrusion of Warm, Modified Circumpolar Deep Water in Quilty Bay, East Antarctica during Austral Winter",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 35",
+				"sessionNo": "3a",
+				"sessionName": "Ocean-atmospheric Processes",
+				"registrationNo": "NCPS2025/111",
+				"presenterName": "Ms. Shreya Mehta",
+				"abstractTitle": "How effective is Ocean Alkalinity Enhancement as a Carbon Dioxide Removal method in the Indian Sector of the Southern Ocean?",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 36",
+				"sessionNo": "3a",
+				"sessionName": "Ocean-atmospheric Processes",
+				"registrationNo": "NCPS2025/164",
+				"presenterName": "Mr. Sidhesh Gajanan Borker",
+				"abstractTitle": "Dimethylsulfide dynamics in the Indian Sector of the Southern Ocean during the withdrawal phase of the austral summer 2025.",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 37",
+				"sessionNo": "3a",
+				"sessionName": "Ocean-atmospheric Processes",
+				"registrationNo": "NCPS2025/165",
+				"presenterName": "Mr. Soumyadeep Dutta",
+				"abstractTitle": "Characteristics of an annually recurring open-ocean polynya in the Southern Ocean",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 38",
+				"sessionNo": "3a",
+				"sessionName": "Ocean-atmospheric Processes",
+				"registrationNo": "NCPS2025/221",
+				"presenterName": "Mr. Jitender Singh",
+				"abstractTitle": "High-Resolution GHG observations over Southern Ocean: Results from cruise campaign SOE-12, Feb-March 2025",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 39",
+				"sessionNo": "3a",
+				"sessionName": "Ocean-atmospheric Processes",
+				"registrationNo": "NCPS2025/222",
+				"presenterName": "Ms. Mansi Gupta",
+				"abstractTitle": "A comparative study on the Dimethylsulfide emission processes over the Northern and Southern Indian Ocean",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 40",
+				"sessionNo": "3a",
+				"sessionName": "Ocean-atmospheric Processes",
+				"registrationNo": "NCPS2025/289",
+				"presenterName": "Ms. Cxynna S",
+				"abstractTitle": "Recurring eddies in the Southern Subtropical and Subantarctic frontal regions of the Indian sector of the Southern Ocean during austral summer",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 41",
+				"sessionNo": "3a",
+				"sessionName": "Ocean-atmospheric Processes",
+				"registrationNo": "NCPS2025/304",
+				"presenterName": "Dr. Vishnu Narayanan Nampoothiri S",
+				"abstractTitle": "Decadal variability and reassessment of the hydrography and water mass characteristics in the Indian Sector of Southern Ocean",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 42",
+				"sessionNo": "3a",
+				"sessionName": "Ocean-atmospheric Processes",
+				"registrationNo": "NCPS2025/312",
+				"presenterName": "Mr. Roni Johns Abraham",
+				"abstractTitle": "Role of mesoscale eddies in the warm water intrusion to the shelf regions of the Prydz Bay, Eastern Antarctica during Austral Summer",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 43",
+				"sessionNo": "3a",
+				"sessionName": "Ocean-atmospheric Processes",
+				"registrationNo": "NCPS2025/397",
+				"presenterName": "Ms. Alvia Begum",
+				"abstractTitle": "Past Ocean-Atmosphere CO₂ Exchange and SST Variability in the Indian Sector of the Southern Ocean",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 44",
+				"sessionNo": "3b",
+				"sessionName": "Biogeochemical Processes",
+				"registrationNo": "NCPS2025/29",
+				"presenterName": "Dr. Gurumoorthi",
+				"abstractTitle": "Rising Marine Heatwaves in the Southern Ocean: Regional Hotspots and the Impact of ENSO",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 45",
+				"sessionNo": "3b",
+				"sessionName": "Biogeochemical Processes",
+				"registrationNo": "NCPS2025/32",
+				"presenterName": "Dr. Pooja Prabhakar Ghadi",
+				"abstractTitle": "Sea Ice Dynamics and SST Variability Around the Kerguelen Plateau: Insights from Diatom Records",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 46",
+				"sessionNo": "3b",
+				"sessionName": "Biogeochemical Processes",
+				"registrationNo": "NCPS2025/99",
+				"presenterName": "Mr. Sreerag",
+				"abstractTitle": "Inter-annual Variability in Environmental Forcing and Phytoplankton Community Structure in the Indian Sector of the Southern Ocean",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 47",
+				"sessionNo": "3b",
+				"sessionName": "Biogeochemical Processes",
+				"registrationNo": "NCPS2025/113",
+				"presenterName": "Mr. Sunil Kumar Padhi",
+				"abstractTitle": "Layers Beneath the Surface: Decoding Deep Chlorophyll Maxima in the Indian Sector of the Southern Ocean",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 48",
+				"sessionNo": "3b",
+				"sessionName": "Biogeochemical Processes",
+				"registrationNo": "NCPS2025/128",
+				"presenterName": "Mr. Ranjan Kumar Sahu",
+				"abstractTitle": "ADCP derived backscatter as a zooplankton proxy",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 49",
+				"sessionNo": "3b",
+				"sessionName": "Biogeochemical Processes",
+				"registrationNo": "NCPS2025/252",
+				"presenterName": "Mr. Boda Srinivas",
+				"abstractTitle": "Transported planktic foraminifera compromise high-latitude Mg/Ca thermometry",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 50",
+				"sessionNo": "3b",
+				"sessionName": "Biogeochemical Processes",
+				"registrationNo": "NCPS2025/310",
+				"presenterName": "Ms. Arya P Kumar",
+				"abstractTitle": "Role of Mesoscale Eddies in Modulating Nutrient Transport and Primary Productivity in the Indian Sector of the Southern Ocean (2010-2024)",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 51",
+				"sessionNo": "3b",
+				"sessionName": "Biogeochemical Processes",
+				"registrationNo": "NCPS2025/339",
+				"presenterName": "Ms. Nandini Raj",
+				"abstractTitle": "Particulate Organic Matter Dynamics of during a developing Under-Ice pelagic bloom in Prydz Bay, Antarctica",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 52",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/47",
+				"presenterName": "Ms. Seerat Magray",
+				"abstractTitle": "Remote sensing-based assessment of albedo changes from 2001-2022 on benchmark glaciers in western Himalaya, India using Google Earth Engine: implications on glacier mass loss",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 53",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/110",
+				"presenterName": "Dr. Aditya Mishra",
+				"abstractTitle": "Estimating aerosol induced reduction in snow cover days over Indian Himalayas",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 54",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/125",
+				"presenterName": "Dr. Chandan Sarangi",
+				"abstractTitle": "Enhanced Snow cover day implicates aerosol-snow association over Himalayas",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 55",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/134",
+				"presenterName": "Ms. Shruti Singh",
+				"abstractTitle": "Recent Volcanic eruption signatures from the two coastal ice rises in East Antarctica",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 56",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/140",
+				"presenterName": "Dr. Anirudha Mahagaonkar",
+				"abstractTitle": "Katabatic Winds and Antarctic Subsurface Thermal Dynamics: Insights from a Decade of Thermistor Measurements",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 57",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/146",
+				"presenterName": "Mr. Shivam Sundram",
+				"abstractTitle": "Tracing lead (Pb) sources and transport to East Antarctica using Pb concentration and Isotope Analysis of Surface Snow Cores",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 58",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/150",
+				"presenterName": "Mr. Ishtiaq Ahmed",
+				"abstractTitle": "Reconstruction of glacier evolution and Post-Little Ice Age Glacier Recession\nin the Upper Chenab Basin, Lahaul region, NW Himalaya, India.",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 59",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/185",
+				"presenterName": "Ms. Sapna Azad",
+				"abstractTitle": "Long-Term Mass Balance Assessment of the Lambert Glacier-Amery Ice Shelf Basin in East Antarctica (2009-2023) using Input Output Method.",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 60",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/193",
+				"presenterName": "Mr. Kirti Kumar Mahanta",
+				"abstractTitle": "Surface Geophysical Techniques for Measuring Active Layer Thickness in Himalayan Permafrost Regions",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 61",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/206",
+				"presenterName": "Mr. Durgesh Dwivedi",
+				"abstractTitle": "Glacier Ice Thickness Estimation Using Surface Velocity and Slope Parameters: A Case Study of the Shalang Glacier, Central Himalaya",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 62",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/208",
+				"presenterName": "Dr. Om Kumar",
+				"abstractTitle": "Retreating Hindu Kush Himalaya glaciers, permafrost thawing and past and present carbon climate feedback",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 63",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/237",
+				"presenterName": "Ms. Gopika Das K",
+				"abstractTitle": "Volumetric seasonal evolution of supraglacial lakes on the Greenland Ice Sheet.",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 64",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/257",
+				"presenterName": "Mr. Ajay Godara",
+				"abstractTitle": "Monitoring Geodetic Mass Balance through UAV based Ultra High-Resolution Topography Data Near Schirmacher Oasis, East Antarctica",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 65",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/287",
+				"presenterName": "Ms. Aleena Shajan",
+				"abstractTitle": "Grain Size Distribution Studies and Heavy Mineral Studies of Till Deposits from Princess Elizabath land East Antarctica",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 66",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/299",
+				"presenterName": "Mr. Prankur Sharma",
+				"abstractTitle": "Development of a model to estimate snow depth in the Indian Himalayas using polarimetric SAR data",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 67",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/313",
+				"presenterName": "Ms. Rooma",
+				"abstractTitle": "Eastern Himalayan Retreat: Role of Energy Flux and Climate Variability, Past Trends to Future Outlook",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 68",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/325",
+				"presenterName": "Ms. Arya A R",
+				"abstractTitle": "Long-term glacier mass balance estimation of Baspa glaciers, Himachal Pradesh",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 69",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/328",
+				"presenterName": "Mr. Pawan Singh",
+				"abstractTitle": "Short-Term Monitoring Of Glacier Activities Using Terrestrial\nTime-Lapse Imagery At Drang Drung Glacier, Western Himalaya",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 70",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/351",
+				"presenterName": "Dr. Gautami",
+				"abstractTitle": "Biogeochemical roles of glacier surface sediment during summer in coastal Antarctica",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 71",
+				"sessionNo": "5a",
+				"sessionName": "Cryospheric Processes and Variability",
+				"registrationNo": "NCPS2025/380",
+				"presenterName": "Mr. Adarsh Padhi",
+				"abstractTitle": "Multi-decadal snow cover variability in the Gangotri and Triloki basins: a comparative glacio-hydrological perspective.",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 72",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/48",
+				"presenterName": "Ms. Sakshi Mankotia",
+				"abstractTitle": "Long Term Temperature and Precipitation Trend and Glacier Mass Balance Variations in Suru Sub Basin, Western Himalayas",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 73",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/109",
+				"presenterName": "Mr. Nandu Krishnan",
+				"abstractTitle": "Assessment of Avalanche Hazard from Hanging Glaciers in the Uttarakhand Himalaya: Regional Inventory, Dynamic Flow Modelling, and Exposure Analysis",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 74",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/118",
+				"presenterName": "Mr. Mukut Singha Konwar",
+				"abstractTitle": "Seasonal variability of Surface Mass Balance of Larsemann Sub-basin using ground based data and deducing the impact of meteorological parameters",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 75",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/119",
+				"presenterName": "Mr. Deepak Yuvraj Gajbhiye",
+				"abstractTitle": "Climate-Driven Ice Dynamics and Mass Loss in Central Dronning Maud Land, East Antarctica: Implications for Future Sea-Level Rise",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 76",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/122",
+				"presenterName": "Mr. Umar Faruque",
+				"abstractTitle": "Differing velocities of two neighbouring glaciers in Kumaun Himalaya: Impact of climatic and non-climatic drivers",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 77",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/126",
+				"presenterName": "Mr. Ravindra Kumar",
+				"abstractTitle": "A Fully Automated Multi-Data Approach for Monitoring Glacial Lake Dynamics in High Mountain Asia",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 78",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/149",
+				"presenterName": "Mr. Talawar Raghavendra Chandrappa",
+				"abstractTitle": "Assessment of Water Storage Variability in the Chandra Basin, Western Himalaya using Reanalysis Data",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 79",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/220",
+				"presenterName": "Mr. Subhranil Mustafi",
+				"abstractTitle": "GLDeepNet+: A U-Net-Based Deep Learning Framework for Multi-source Glacial Lake Mapping",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 80",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/224",
+				"presenterName": "Mr. Karthik C B",
+				"abstractTitle": "Surface elevation changes and melt patterns of debris-covered Batal Glacier in the Western Himalaya",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 81",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/245",
+				"presenterName": "Mr. Debapriya Chakraborty",
+				"abstractTitle": "Multi-Modal monitoring and analysis of Flood Pathways for Glacial Lake Outburst",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 82",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/259",
+				"presenterName": "Mr. Pradeep Srinivasalu",
+				"abstractTitle": "Impact of Glacier and Snow Changes on Runoff in the Parvati Basin Using a Distributed Hydrological Model",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 83",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/273",
+				"presenterName": "Mr. Abishek Thamizhmaran",
+				"abstractTitle": "SAR-Based Snow Cover Mapping over Gangotri Glacier Using Polarimetric Descriptors with Validation from Normalized Difference Snow Index (NDSI)",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 84",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/311",
+				"presenterName": "Mr. Shivang Alok",
+				"abstractTitle": "Volume estimation of glaciers in Alaknanda sub-basin",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 85",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/335",
+				"presenterName": "Mr. Shashi Kant Rai",
+				"abstractTitle": "Geomorphic processes in an unreported GLOF cascade and past avalanches in the Warwan basin, Jammu and Kashmir, Western Himalaya",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 86",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/372",
+				"presenterName": "Dr. Sandeep Kumar Mondal",
+				"abstractTitle": "Investigating Zemu Glacier in the Sikkim Himalayas: A Satellite Remote Sensing Based Approach",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 87",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/391",
+				"presenterName": "Ms. Simran Kashyap",
+				"abstractTitle": "Length Change of Selected Benchmark Glaciers in the Indian Himalaya",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 88",
+				"sessionNo": "5b",
+				"sessionName": "Glacier dynamics, processes and glacio-hydrological responses",
+				"registrationNo": "NCPS2025/440",
+				"presenterName": "Dr. Chander Prakash",
+				"abstractTitle": "Quantifying Glacier Dynamics in the Chandra Basin: Linking High-Resolution Surface Temperature and SAR-Derived Velocity Using Machine Learning",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 89",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/41",
+				"presenterName": "Dr. Girija Kalyani Burada",
+				"abstractTitle": "Tracking the Cracks: Insights into Sea Ice Deformation",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 90",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/55",
+				"presenterName": "Ms. Janki Kanzariya",
+				"abstractTitle": "The impact of atmospheric heat fluxes in the recent decade (2015-2022) Sea Surface Temperature warming during Austral Summer in the Antarctic regions.",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 91",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/156",
+				"presenterName": "Mr. Ramakant Prasad",
+				"abstractTitle": "Understanding the Role of ENSO in Modulating Antarctic Sea Ice Extent",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 92",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/163",
+				"presenterName": "Ms. Swathi M",
+				"abstractTitle": "The record low Antarctic sea ice extent of 2023: The role of ocean and atmospheric factors",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 93",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/301",
+				"presenterName": "Dr. Tariq Ejaz",
+				"abstractTitle": "Increasing Weddell Sea Ice variability in recent decades triggered by high-frequency Pacific Oscillations",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 94",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/303",
+				"presenterName": "Mr. Aravind Manikandan M K",
+				"abstractTitle": "Interannual variability of Landfast-sea-ice in the Prydz Bay region of East Antarctica",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 95",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/323",
+				"presenterName": "Ms. Kshitija Shrimant Suryawanshi",
+				"abstractTitle": "Sea ice extremes in the Ross Sea during winter 2023: Role of ocean-atmospheric forcing",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 96",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/336",
+				"presenterName": "Mr. Sathish Kashaboina",
+				"abstractTitle": "Extreme temperature events and its impact on Antarctic heat waves",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 97",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/350",
+				"presenterName": "Mr. Jeebanjyoti Swain",
+				"abstractTitle": "Formation of an open-ocean polynya in the eastern Antarctic region: Insights from hydrographic observations, remote sensing, and reanalysis data",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 98",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/354",
+				"presenterName": "Mr. Suraj Ravindran",
+				"abstractTitle": "Subseasonal to Seasonal forecasting of Arctic sea ice using NCMRWF seamless modeling system.",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 99",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/360",
+				"presenterName": "Dr. Ashwita Chouksey",
+				"abstractTitle": "Teleconnection between Antarctic Sea Ice and the Indian Summer Monsoon",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 100",
+				"sessionNo": "6a",
+				"sessionName": "Sea ice variability and dynamics through time and space",
+				"registrationNo": "NCPS2025/393",
+				"presenterName": "Ms. Akshaya Muraleedharan V",
+				"abstractTitle": "Sea-Ice Concentration in Barents-Kara sea region, Arctic during 2023-24 winter",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 101",
+				"sessionNo": "6b",
+				"sessionName": "Sea-ice modelling and observations",
+				"registrationNo": "NCPS2025/16",
+				"presenterName": "Mr. Pauly Baby John",
+				"abstractTitle": "Status of the PRAISE Ice tethered mooring system in Prydz bay, East Antarctica",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 102",
+				"sessionNo": "6b",
+				"sessionName": "Sea-ice modelling and observations",
+				"registrationNo": "NCPS2025/53",
+				"presenterName": "Ms. Juhi Yadav",
+				"abstractTitle": "Teleconnections between Arctic sea ice and Indian Summer Monsoon Rainfall: Observational and Model Perspectives",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 103",
+				"sessionNo": "6b",
+				"sessionName": "Sea-ice modelling and observations",
+				"registrationNo": "NCPS2025/66",
+				"presenterName": "Ms. Anushka Sunil",
+				"abstractTitle": "Role of Major Climate Modes on Arctic Sea Ice Dynamics",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 104",
+				"sessionNo": "6b",
+				"sessionName": "Sea-ice modelling and observations",
+				"registrationNo": "NCPS2025/91",
+				"presenterName": "Mr. Ajay B",
+				"abstractTitle": "Storm-induced changes in thermal and physical properties of sea ice: A Modelling and Observational Study",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 105",
+				"sessionNo": "6b",
+				"sessionName": "Sea-ice modelling and observations",
+				"registrationNo": "NCPS2025/209",
+				"presenterName": "Ms. Aswathi Das M. T.",
+				"abstractTitle": "An Ocean–Sea Ice–Ice Shelf Coupled Numerical Model for Studying Coastal Ocean Processes in Prydz Bay, East Antarctica",
+				"day": "Day 2"
+			  },
+			  {
+				"boardNo": "P.B. 01",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedback and variability",
+				"registrationNo": "NCPS2025/52",
+				"presenterName": "Mr. Shubhajyoti Roy",
+				"abstractTitle": "Large Ozone Intrusions during Sudden Stratospheric Warmings on the Artic Enhance Ozone Radiative Forcing over South Asia",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 02",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedback and variability",
+				"registrationNo": "NCPS2025/95",
+				"presenterName": "Mr. Rahul Kumar Agrawal",
+				"abstractTitle": "Tracing soil organic carbon loss pathways in the Arctic and Himalayan permafrost regions using radiocarbon and stable carbon isotopes of soil CO2 and CH4",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 03",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedback and variability",
+				"registrationNo": "NCPS2025/103",
+				"presenterName": "Mr. Gurpreet Singh Virk",
+				"abstractTitle": "Global Dimethyl Sulfide Concentrations and Fluxes resilient to interannual climate modes",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 04",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedback and variability",
+				"registrationNo": "NCPS2025/123",
+				"presenterName": "Mr. Anurag Chaudhary",
+				"abstractTitle": "Interaction of Arctic Amplification with the modal variability of the\nannual mean Hadley cell on inter-annual timescales.",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 05",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedback and variability",
+				"registrationNo": "NCPS2025/136",
+				"presenterName": "Dr. Sourav Chatterjee",
+				"abstractTitle": "Variability of ocean heat content and marine heat waves in the Nordic Seas.",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 06",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedback and variability",
+				"registrationNo": "NCPS2025/177",
+				"presenterName": "Ms. Abhirami M",
+				"abstractTitle": "Assessing Future Climate Projections: An In-depth Analysis of CMIP6 Models on Indian Ocean Warming, Sea Surface Temperature Biases, and Precipitation Patterns",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 07",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedback and variability",
+				"registrationNo": "NCPS2025/211",
+				"presenterName": "Ms. Ayushi Udgata",
+				"abstractTitle": "Geomorphological Influence on Biogeochemical Variability in Antarctic Lake Sediments: Elemental Signatures from lakes of Schirmacher Oasis",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 08",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedback and variability",
+				"registrationNo": "NCPS2025/281",
+				"presenterName": "Mr. Mishab Yaseen Pk",
+				"abstractTitle": "Hydrographic and Biogeochemical Responses to Atlantic Water Intrusions in Kongsfjorden",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 09",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedback and variability",
+				"registrationNo": "NCPS2025/282",
+				"presenterName": "Ms. Roshni K S",
+				"abstractTitle": "Geochemical Insights into Productivity and Nutrient Utilization Variability Across Glacial-Interglacial Cycles in the Atlantic Sector of the Southern Ocean",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 10",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedback and variability",
+				"registrationNo": "NCPS2025/283",
+				"presenterName": "Mr. Akshay Pradeep",
+				"abstractTitle": "Study of Precipitation Over Ny Ålesund Using High-Resolution OTT PARSIVEL Laser Disdrometer",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 11",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedback and variability",
+				"registrationNo": "NCPS2025/340",
+				"presenterName": "Mr. Ahammed Shereef Ms",
+				"abstractTitle": "Intraseasonal Warm Water Intrusions into an Arctic Fjord: Wintertime Dynamics in Kongsfjorden, Svalbard",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 12",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedback and variability",
+				"registrationNo": "NCPS2025/344",
+				"presenterName": "Ms. Rina Rani Palei",
+				"abstractTitle": "Microtextural Variations of Pyrite in Foraminiferal Tests: Indicators of Redox Shifts at the Sediment–Water Interface",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 13",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedback and variability",
+				"registrationNo": "NCPS2025/355",
+				"presenterName": "Ms. Tanuja",
+				"abstractTitle": "Climate Variability and Emerging Trends in the Beas Basin, Northwestern Himalayas",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 14",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedback and variability",
+				"registrationNo": "NCPS2025/356",
+				"presenterName": "Mr. Swadesh Mohapatra",
+				"abstractTitle": "Teleconnecting the Poles to the Tropics: SAM-Mascarine High Coupling and Indian Monsoon Variability",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 15",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedback and variability",
+				"registrationNo": "NCPS2025/389",
+				"presenterName": "Dr. Km Ajayeta Rathi",
+				"abstractTitle": "From Bloom to Decline: Tracking Primary Productivity in Arctic Kongsfjorden",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 16",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedback and variability",
+				"registrationNo": "NCPS2025/402",
+				"presenterName": "Dr. Subeesh MP",
+				"abstractTitle": "Sub-Inertial Diurnal Internal Waves on the Arctic Shelf and Slope: Insights from Observations and High-Resolution Modeling",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 17",
+				"sessionNo": "4a",
+				"sessionName": "Physical forcings, biogeochemical feedback and variability",
+				"registrationNo": "NCPS2025/409",
+				"presenterName": "Ms. Kruttika Mohapatra",
+				"abstractTitle": "Dissolved Sulfur isotopic composition of the Brahmaputra river system: A time-series study",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 18",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/33",
+				"presenterName": "Ms. Anoosha",
+				"abstractTitle": "Reconstructing Climate and Ecology Through Diatom Analysis: A Micro to Macro Approach",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 19",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/34",
+				"presenterName": "Dr. Thena T",
+				"abstractTitle": "Volcanic Forcing and Ocean Response: Sedimentary and SST Signals of Subpolar North Atlantic Climate Variability during the Mid-Pleistocene",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 20",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/60",
+				"presenterName": "Mr. Rohit Thangjam",
+				"abstractTitle": "A ~2500 years record of climate events reflected in high Arctic fjord sediment and its probable connection to human societal changes globally",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 21",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/83",
+				"presenterName": "Dr. Rajkumari Priyadarshini Devi",
+				"abstractTitle": "Reports of selachians from the Middle Eocene Harudi Formation of Kutch, Gujarat.",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 22",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/100",
+				"presenterName": "Mr. Uday Sharma",
+				"abstractTitle": "Glacio-fluvial landform evolution in transitional climatic settings of Spiti basin, NW Himalaya",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 23",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/144",
+				"presenterName": "Dr. Sreevidya Edayiliam",
+				"abstractTitle": "Late Quaternary frontal dynamics and paleoproductivity changes in the Indian Sector of the Southern Ocean inferred from planktonic foraminiferal assemblages",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 24",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/158",
+				"presenterName": "Mr. Ghulam Rabbani",
+				"abstractTitle": "Reconstruction of East Antarctic Iceâ€‘Sheet Dynamics through Sediment Provenance Studies using Radiogenic Isotope Records",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 25",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/207",
+				"presenterName": "Dr. Maria Fernandes",
+				"abstractTitle": "Role of North Atlantic Deep Waters in Modulating Deepwater Redox Conditions in the Tropics",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 26",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/238",
+				"presenterName": "Ms. Aditi Nautiyal",
+				"abstractTitle": "Sea-Surface temperatures in the Indian Polar Front Zone of the Southern Ocean for the last 40,000 years",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 27",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/255",
+				"presenterName": "Dr. Amritpal Singh Chaddha",
+				"abstractTitle": "Crystallographic and molecular deduced palaeoceanographic changes in the Indian sector of the Southern Ocean",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 28",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/274",
+				"presenterName": "Ms. Stuti Jain",
+				"abstractTitle": "Four Century Record of Forest-Stand Structure and Tree-line Dynamics in Kashmir, Western Himalayas",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 29",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/280",
+				"presenterName": "Ms. Khushboo Kumari",
+				"abstractTitle": "A sea-ice history of Southern Ocean since the last glacial-interglacial cycle",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 30",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/284",
+				"presenterName": "Mr. Biswaranjan Jena",
+				"abstractTitle": "Multi-Proxy Evidence of Paleoenvironmental Shifts Driven by Nutrient Supply Variability and Glacial Cycles in Baffin Bay: Insights from IODP Expedition 400 Sediments",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 31",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/285",
+				"presenterName": "Ms. Sakshi Mishra",
+				"abstractTitle": "Paleoenvironment Changes during Late Pleistocene: Insights from Geochemical Proxies IODP 400 Site U1604, Northwest Greenland",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 32",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/327",
+				"presenterName": "Ms. Sharmila Sherin Vm",
+				"abstractTitle": "Antarctic Influence on Tropical Indian Ocean SSTs During Heinrich Stadials",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 33",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/330",
+				"presenterName": "Dr. Harikrishnan Guruvayoorappan",
+				"abstractTitle": "Diatom based Sea ice reconstructions: How diatoms can be used to study modern as well as past sea ice variability in the Arctic",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 34",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/331",
+				"presenterName": "Dr. Mohamad Nuruzzama",
+				"abstractTitle": "Investigating global climate signals in Antarctic lacustrine archives: A 25,000-year record from Schirmacher Oasis",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 35",
+				"sessionNo": "4b",
+				"sessionName": "Past climate variability and global linkages",
+				"registrationNo": "NCPS2025/358",
+				"presenterName": "Mr. Abhishek Verma",
+				"abstractTitle": "Decoding Late Quaternary Climatic Shifts in Larsemann Hills, East Antarctica: insights of quartz grain luminescence Sensitivity.",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 36",
+				"sessionNo": "4c",
+				"sessionName": "Climate change and its impact in polar regions",
+				"registrationNo": "NCPS2025/39",
+				"presenterName": "Dr. Biswajit Roy",
+				"abstractTitle": "Macroalgal growth in Arctic fjords and its impact in carbon dynamics under recent warming trends",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 37",
+				"sessionNo": "4c",
+				"sessionName": "Climate change and its impact in polar regions",
+				"registrationNo": "NCPS2025/77",
+				"presenterName": "Ms. Souhitya Pattanayak",
+				"abstractTitle": "Relative influence of Southern Annular Mode and Zonal Wavenumber 3 on Antarctic Surface Temperature",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 38",
+				"sessionNo": "4c",
+				"sessionName": "Climate change and its impact in polar regions",
+				"registrationNo": "NCPS2025/97",
+				"presenterName": "Dr. Resmi P",
+				"abstractTitle": "Glacial Meltwater as a Dominant Methane Source in the Arctic: Comparative Study of Kongsfjorden (an Arctic fjord) and Ny-Ålesund Systems",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 39",
+				"sessionNo": "4c",
+				"sessionName": "Climate change and its impact in polar regions",
+				"registrationNo": "NCPS2025/101",
+				"presenterName": "Mr. Sankirna Devidas Joge",
+				"abstractTitle": "Long-term seasonal changes in Dimethyl sulfide (DMS) concentrations for the Arctic",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 40",
+				"sessionNo": "4c",
+				"sessionName": "Climate change and its impact in polar regions",
+				"registrationNo": "NCPS2025/112",
+				"presenterName": "Mr. Deva Jefflin A R",
+				"abstractTitle": "Evaluating Glacier Mass Loss in the Chandra Basin: Field-Climate Data vs. Spatial Modeling Techniques",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 41",
+				"sessionNo": "4c",
+				"sessionName": "Climate change and its impact in polar regions",
+				"registrationNo": "NCPS2025/115",
+				"presenterName": "Mr. Nandakishore Menon",
+				"abstractTitle": "CHNS-Based Sediment Chemistry as a Proxy for Antarctic Climate Reconstruction: A Case Study from the Larsemann Hills",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 42",
+				"sessionNo": "4c",
+				"sessionName": "Climate change and its impact in polar regions",
+				"registrationNo": "NCPS2025/145",
+				"presenterName": "Ms. Athulya R",
+				"abstractTitle": "Assessing the Impact of Warming on Arctic Precipitation Using Pseudo-Global Warming Experiments with Polar WRF",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 43",
+				"sessionNo": "4c",
+				"sessionName": "Climate change and its impact in polar regions",
+				"registrationNo": "NCPS2025/239",
+				"presenterName": "Dr. Cheryl A. Noronha E D Mello",
+				"abstractTitle": "A 9,000-Year Lacustrine Record of Mid-Holocene Marine Transgression and Climate Dynamics in East Antarctica",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 44",
+				"sessionNo": "4c",
+				"sessionName": "Climate change and its impact in polar regions",
+				"registrationNo": "NCPS2025/241",
+				"presenterName": "Ms. Anirjita Das",
+				"abstractTitle": "Role of ocean and atmospheric processes on mixed layer depth variability in the Arctic between 2000 - 2023",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 45",
+				"sessionNo": "4c",
+				"sessionName": "Climate change and its impact in polar regions",
+				"registrationNo": "NCPS2025/243",
+				"presenterName": "Ms. Rahna Ramesh. T",
+				"abstractTitle": "Holocene Black carbon records from Pup Lagoon Lake sediments of East Antarctica and evidence for paleofire",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 46",
+				"sessionNo": "4c",
+				"sessionName": "Climate change and its impact in polar regions",
+				"registrationNo": "NCPS2025/291",
+				"presenterName": "Ms. Rachana Subba",
+				"abstractTitle": "Temporal Variability in the δ¹³C Signature of Atmospheric CO₂ in the Indian Sector of the Southern Ocean",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 47",
+				"sessionNo": "4c",
+				"sessionName": "Climate change and its impact in polar regions",
+				"registrationNo": "NCPS2025/298",
+				"presenterName": "Mr. Devendra Kumar Dubey",
+				"abstractTitle": "The role of the Amundsen Sea Blocking on West Antarctic climate",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 48",
+				"sessionNo": "7a",
+				"sessionName": "Planktons: climatological and ecological perspectives",
+				"registrationNo": "NCPS2025/24",
+				"presenterName": "Ms. Sahina Gazi",
+				"abstractTitle": "Tiny Siliceous Architects from the Southern Indian Ocean: Significant observations using FE-SEM technique",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 49",
+				"sessionNo": "7a",
+				"sessionName": "Planktons: climatological and ecological perspectives",
+				"registrationNo": "NCPS2025/198",
+				"presenterName": "Ms. Pratiksha Dattatraya Deshmukh",
+				"abstractTitle": "Interplay between bacterial communities and summer phytoplankton bloom during the melting phase of land-fast sea ice in Prydz Bay, East Antarctica",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 50",
+				"sessionNo": "7a",
+				"sessionName": "Planktons: climatological and ecological perspectives",
+				"registrationNo": "NCPS2025/240",
+				"presenterName": "Ms. Dhuhsana",
+				"abstractTitle": "Coccolithophore ecology and biogeography in the South West Atlantic Ocean.",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 51",
+				"sessionNo": "7a",
+				"sessionName": "Planktons: climatological and ecological perspectives",
+				"registrationNo": "NCPS2025/296",
+				"presenterName": "Ms. Anna Maria Mathews",
+				"abstractTitle": "Distribution of Pico-phytoplankton (cyanobacteria) in Arctic and Southern Ocean Polar Ecosystem",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 52",
+				"sessionNo": "7a",
+				"sessionName": "Planktons: climatological and ecological perspectives",
+				"registrationNo": "NCPS2025/306",
+				"presenterName": "Mr. Fazil Rahiman",
+				"abstractTitle": "Biogeochemical Tracers of Organic Matter in Arctic Fjord Sediments",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 53",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/15",
+				"presenterName": "Dr. Ashok Jagtap",
+				"abstractTitle": "Cold-adapted Bioactive compounds from Arctic macroalgae: Emerging Bioprospecting Resources",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 54",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/26",
+				"presenterName": "Ms. Ujjaini Basu",
+				"abstractTitle": "Ecosystem Responses to Atlantification: A Foraminiferal Perspective from Krossfjorden, Svalbard",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 55",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/37",
+				"presenterName": "Ms. Jahanavi Babu",
+				"abstractTitle": "Benthic Community Patterns Along Environmental Gradients in Kongsfjord, Svalbard: Insights from Indian Arctic Expedition - 2023",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 56",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/114",
+				"presenterName": "Dr. Pratika Singh",
+				"abstractTitle": "In Silico Exploration of Diatom ISIP and Microbial Siderophore Interactions: Iron Tug-of-War in the Southern Ocean",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 57",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/265",
+				"presenterName": "Mr. Soumya Subhra Baishnab",
+				"abstractTitle": "Influence of environmental parameters in modulating the species and trait composition of  meiobenthic population in high Arctic fjords: unveiling through hierarchical modeling",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 58",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/288",
+				"presenterName": "Dr. Srinivas Bikkina",
+				"abstractTitle": "Distinct 13C-footprints of particulate organic matter (POM) in the freshwater lakes of Schirmacher Hills, East Antarctica",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 59",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/290",
+				"presenterName": "Ms. Haripriya T K",
+				"abstractTitle": "Spatial Distribution and Ecological Implications of Heavy Metals in Surface Sediments of Schirmacher Hills Lakes, East Antarctica",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 60",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/307",
+				"presenterName": "Ms. Snigdha Bhaumik",
+				"abstractTitle": "The Signature of Evolution: Phylogenetic Signal and Functional Ecology of Arctic Macrobenthos",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 61",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/309",
+				"presenterName": "Ms. Sanya Pandoh",
+				"abstractTitle": "Organic Matter Characterization of Terrestrial Soil and Sediments near Kongsfjorden, Svalbard (Arctic)",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 62",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/317",
+				"presenterName": "Ms. Archana Singh",
+				"abstractTitle": "Understanding Organic Carbon Sources and Fate in a Rapidly Changing Arctic Fjord System",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 63",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/322",
+				"presenterName": "Ms. Anupama Jims",
+				"abstractTitle": "Autonomous Image-Based Zooplankton Monitoring and Classification in Arctic Polar Ecosystems",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 64",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/332",
+				"presenterName": "Dr. Felix M Philip",
+				"abstractTitle": "An AI-Powered Autonomous System for Real-Time Marine Species Identification and Climate-Driven Migration Tracking",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 65",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/337",
+				"presenterName": "Mr. Jayakrishnan M",
+				"abstractTitle": "Exploring Cryosphere bacteria for Plant growth promotion and Disease Control",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 66",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/341",
+				"presenterName": "Ms. Athira Menon T",
+				"abstractTitle": "Invisible Drivers of Change: Viruses in Polar Ecosystems and Their Climate Interactions",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 67",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/342",
+				"presenterName": "Ms. Anjana M",
+				"abstractTitle": "Towards Baseline Data on the Characterization of Organic Matter in Arctic Tundra Vegetation",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 68",
+				"sessionNo": "7b",
+				"sessionName": "Diversity and Ecology of Flora and Fauna",
+				"registrationNo": "NCPS2025/411",
+				"presenterName": "Dr. Varada S Damare",
+				"abstractTitle": "Bioprospecting Arctic Thraustochytrids: Isolation and Characterization of Hydrocarbon-Degrading and Antibacterial Strains",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 69",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/6",
+				"presenterName": "Ms. Kavya K B",
+				"abstractTitle": "Discovery of Potential Chemotherapeutic Agents from Actinomycetes Isolated from the Arctic Kongsfjord",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 70",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/30",
+				"presenterName": "Ms. Shwetakshi Mishra",
+				"abstractTitle": "Characterizing the Arctic Samples- A Predictive Approach to Detect Occurrence of Biohydrogen Producing Microbes",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 71",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/50",
+				"presenterName": "Mr. Rajdeep Shaw",
+				"abstractTitle": "Antarctic Bacterial Extracellular Polysaccharide Coating Enhances the Shelf Life of Tomato fruit after post-harvesting",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 72",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/121",
+				"presenterName": "Dr. Aritri Sanyal",
+				"abstractTitle": "Insights into ecosystem development in Antarctic cryoconite holes",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 73",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/142",
+				"presenterName": "Mr. Rantim Bhattacharjee",
+				"abstractTitle": "Optimization and Characterization of Bacterial Siderophores from the Indian Sector of the Southern Ocean",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 74",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/179",
+				"presenterName": "Ms. Aanchal Chauhan",
+				"abstractTitle": "Comparative Analysis of EPS-Mediated Biofilm Formation on Glass and Plastic Surfaces from Polar Bacterial Isolates",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 75",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/219",
+				"presenterName": "Mr. Karthik S",
+				"abstractTitle": "Yeast Diversity in Faeces and Feathers of Antarctic Penguins and Seals",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 76",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/236",
+				"presenterName": "Ms. Anju Chalari",
+				"abstractTitle": "Manganese Enrichment Alters Benthic Bacterial Community Composition in Arctic Fjord Sediments",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 77",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/247",
+				"presenterName": "Mr. Akmal Hashim Hashimji",
+				"abstractTitle": "Arctic'S Chromatic Paradox: Unveiling the Bioactive and Photoprotective Secrets of Polar Bacterial Pigments",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 78",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/253",
+				"presenterName": "Mr. Shekar Babu Kumbha",
+				"abstractTitle": "Unveiling the Cryoprotective Potential of Antarctic Marine Sediment Bacteria",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 79",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/320",
+				"presenterName": "Mr. Vishal Kumar",
+				"abstractTitle": "Understanding Microbial Lipid (GDGT and 3-OH FAs) Responses Across Arctic Ecological Gradients",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 80",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/324",
+				"presenterName": "Ms. Amrutha Priya R",
+				"abstractTitle": "Isolation and Characterization of Multidrug-Resistant Bacteria from the Southern Ocean Using Phenotypic and Molecular Approaches",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 81",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/326",
+				"presenterName": "Mr. Sai Mahesh Kumar S",
+				"abstractTitle": "Diversity and Bioprospecting of Marine Bacteria from Ny-Ålesund- the High Arctic Region",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 82",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/334",
+				"presenterName": "Ms. Farsana A",
+				"abstractTitle": "Arctic actinomycetes as a novel source of L-asparaginase with relevance to food safety and cancer therapy",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 83",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/343",
+				"presenterName": "Dr. Akhil Prakash E",
+				"abstractTitle": "Survival kinetics of selected multidrug resistant bacteria in the Arctic, Antarctic, and tropical region",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 84",
+				"sessionNo": "7c",
+				"sessionName": "Microbial diversity: their role in the environment and industry",
+				"registrationNo": "NCPS2025/370",
+				"presenterName": "Ms. Akhila A",
+				"abstractTitle": "Unveiling the Ecological Roles of Novel Microbial Species in Antarctic Aquatic Ecosystems: Implications for Climate Change",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 85",
+				"sessionNo": "7d",
+				"sessionName": "Environmental Monitoring and Assessment",
+				"registrationNo": "NCPS2025/57",
+				"presenterName": "Ms. Saritha V K",
+				"abstractTitle": "PFAS in the Arctic Fjords and the Terrestrial Environment of Ny-Ãlesund, Svalbard",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 86",
+				"sessionNo": "7d",
+				"sessionName": "Environmental Monitoring and Assessment",
+				"registrationNo": "NCPS2025/89",
+				"presenterName": "Mr. Vysakh S",
+				"abstractTitle": "Mapping Microplastic Risk Zones in the Southern Ocean Using Satellite-Derived Environmental Data",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 87",
+				"sessionNo": "7d",
+				"sessionName": "Environmental Monitoring and Assessment",
+				"registrationNo": "NCPS2025/124",
+				"presenterName": "Mr. Dibyananda Sahoo",
+				"abstractTitle": "Radiation Environment Characterisation in the Vicinity of Indian Arctic Station Himadri during Solar Cycle 25",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 88",
+				"sessionNo": "7d",
+				"sessionName": "Environmental Monitoring and Assessment",
+				"registrationNo": "NCPS2025/143",
+				"presenterName": "Dr. Nishant Jain",
+				"abstractTitle": "Air quality monitoring around the Indian Antarctica research stations",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 89",
+				"sessionNo": "7d",
+				"sessionName": "Environmental Monitoring and Assessment",
+				"registrationNo": "NCPS2025/190",
+				"presenterName": "Ms. Vaishnavi Dixit",
+				"abstractTitle": "Unveiling hidden benthic foraminiferal diversity in the Indian Sector of the Southern Ocean (ISSO): insights from eDNA metabarcoding studies",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 90",
+				"sessionNo": "7d",
+				"sessionName": "Environmental Monitoring and Assessment",
+				"registrationNo": "NCPS2025/230",
+				"presenterName": "Ms. Jeeva Raj S",
+				"abstractTitle": "AI-Driven Analysis of ROV Imagery for Object Detection, Environmental Profiling, and Habitat Assessment in Antarctic Coastal Waters",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 91",
+				"sessionNo": "7d",
+				"sessionName": "Environmental Monitoring and Assessment",
+				"registrationNo": "NCPS2025/271",
+				"presenterName": "Ms. Ancy C Stoy",
+				"abstractTitle": "A Pocket-Sized Tool for Polar Watch: Integrating Mini Secchi Disk, Forel-Ule Colour Scale, and Citizen Science for Water Quality Monitoring in Polar Environments",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 92",
+				"sessionNo": "7d",
+				"sessionName": "Environmental Monitoring and Assessment",
+				"registrationNo": "NCPS2025/361",
+				"presenterName": "Dr. Siddhartha Sarkar",
+				"abstractTitle": "Black carbon in Antarctic lakes: Distribution and its stable isotopic composition",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 93",
+				"sessionNo": "8a",
+				"sessionName": "Engineering and Infrastructure for Polar Regions",
+				"registrationNo": "NCPS2025/135",
+				"presenterName": "Mr. Sarabjeet Singh Chhabra",
+				"abstractTitle": "Application of Artificial Intelligence (AI) in Arctic Expedition Logistics",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 94",
+				"sessionNo": "8a",
+				"sessionName": "Engineering and Infrastructure for Polar Regions",
+				"registrationNo": "NCPS2025/166",
+				"presenterName": "Ms. Nazira Begum",
+				"abstractTitle": "Year-round aerosol sampling facility in the Arctic",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 95",
+				"sessionNo": "8a",
+				"sessionName": "Engineering and Infrastructure for Polar Regions",
+				"registrationNo": "NCPS2025/192",
+				"presenterName": "Mr. Rahul Kumar",
+				"abstractTitle": "Evaluating Wind Energy Viability at Maitri Research Base in Antarctica",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 96",
+				"sessionNo": "8a",
+				"sessionName": "Engineering and Infrastructure for Polar Regions",
+				"registrationNo": "NCPS2025/195",
+				"presenterName": "Mr. Ariz Ahmad",
+				"abstractTitle": "Power Management Challenges Amidst Growing Scientific Research at Bharati Station",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 97",
+				"sessionNo": "8a",
+				"sessionName": "Engineering and Infrastructure for Polar Regions",
+				"registrationNo": "NCPS2025/199",
+				"presenterName": "Dr. Pramod Bhaiyasaheb Shinde",
+				"abstractTitle": "Development and Deployment of an Automatic Snow Gauge System for Accurate Snowfall Measurement in North India",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 98",
+				"sessionNo": "8a",
+				"sessionName": "Engineering and Infrastructure for Polar Regions",
+				"registrationNo": "NCPS2025/416",
+				"presenterName": "Dr. Prasad Vinayak Patil",
+				"abstractTitle": "Underwater Robotics in Polar Regions: Technologies and Applications",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 99",
+				"sessionNo": "8b",
+				"sessionName": "Communication and Data Systems in Extreme Environments",
+				"registrationNo": "NCPS2025/377",
+				"presenterName": "Ms. Runjhun Chandra",
+				"abstractTitle": "Launch Vehicle Tracking and Data Reception from Antarctica: Contributions of AGEOS to Indian Space Missions",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 100",
+				"sessionNo": "8c",
+				"sessionName": "Health, Safety, and Human Factors in Polar Operations",
+				"registrationNo": "NCPS2025/116",
+				"presenterName": "Ms. Ranjita Behera",
+				"abstractTitle": "Psychological Resilience in Extreme Environments: Managing Mental Health on Polar Expeditions",
+				"day": "Day 3"
+			  },
+			  {
+				"boardNo": "P.B. 101",
+				"sessionNo": "8d",
+				"sessionName": "Governance, Policy, and International Cooperation",
+				"registrationNo": "NCPS2025/279",
+				"presenterName": "Ms. Arti Kumari",
+				"abstractTitle": "Arctic Governance in a Multipolar World: Russia's Role and India's Aspirations",
+				"day": "Day 3"
+			  }
+
+            // ADD ALL YOUR POSTER DATA HERE IN THE SAME FORMAT
+            // You can generate this from your Excel file using the Python script I'll provide
+        ];
+
+        // Initialize the application
+        document.addEventListener('DOMContentLoaded', function() {
+            updateStats();
+            setupEventListeners();
+        });
+
+        // Setup event listeners
+        function setupEventListeners() {
+            // Search button
+            document.getElementById('searchBtn').addEventListener('click', performSearch);
+            
+            // Enter key on search input
+            document.getElementById('searchInput').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') performSearch();
+            });
+            
+            // Radio button changes
+            document.querySelectorAll('input[name="searchType"]').forEach(radio => {
+                radio.addEventListener('change', function() {
+                    updateSearchUI();
+                    document.getElementById('searchInput').value = '';
+                    showInitialState();
+                });
+            });
+        }
+
+        // Update search UI based on selected option
+        function updateSearchUI() {
+            const searchType = document.querySelector('input[name="searchType"]:checked').value;
+            const input = document.getElementById('searchInput');
+            const regOption = document.getElementById('regOption');
+            const nameOption = document.getElementById('nameOption');
+            
+            if (searchType === 'registration') {
+                input.placeholder = 'Enter Registration Number (e.g., NCPS2025/175 or just 175)';
+                regOption.classList.add('active');
+                nameOption.classList.remove('active');
+            } else {
+                input.placeholder = 'Enter Presenter Name (e.g., Akash Kumar or just Kumar)';
+                nameOption.classList.add('active');
+                regOption.classList.remove('active');
+            }
+        }
+
+        // Perform search
+        function performSearch() {
+            const searchType = document.querySelector('input[name="searchType"]:checked').value;
+            const searchValue = document.getElementById('searchInput').value.trim();
+            
+            if (!searchValue) {
+                showInitialState();
+                return;
+            }
+            
+            const results = postersData.filter(poster => {
+                if (searchType === 'registration') {
+                    return poster.registrationNo.toLowerCase().includes(searchValue.toLowerCase());
+                } else {
+                    return poster.presenterName.toLowerCase().includes(searchValue.toLowerCase());
+                }
+            });
+            
+            displayResults(results, `Search results for "${searchValue}"`);
+        }
+
+        // Filter by day
+        function filterByDay(day) {
+            const results = postersData.filter(poster => poster.day === day);
+            displayResults(results, `${day} Posters`);
+            document.getElementById('searchInput').value = '';
+        }
+
+        // Show all posters
+        function showAll() {
+            displayResults(postersData, 'All Posters');
+            document.getElementById('searchInput').value = '';
+        }
+
+        // Display search results
+        function displayResults(results, headerText = '') {
+            const resultsSection = document.getElementById('resultsSection');
+            
+            if (results.length === 0) {
+                resultsSection.innerHTML = `
+                    <div class="no-results">
+                        <div class="no-results-icon">😕</div>
+                        <div class="no-results-text">No posters found</div>
+                        <div class="no-results-hint">Try a different search term or check the spelling</div>
+                    </div>
+                `;
+                return;
+            }
+            
+            let html = '';
+            
+            if (headerText) {
+                html += `<div class="results-header">
+                    <h2>${headerText}</h2>
+                    <p>${results.length} poster(s) found</p>
+                </div>`;
+            }
+            
+            results.forEach(poster => {
+                html += `
+                    <div class="result-card">
+                        <div class="poster-badges">
+                            <span class="badge badge-day">📅 ${poster.day}</span>
+                            <span class="badge badge-board">📍 ${poster.boardNo}</span>
+                            <span class="badge badge-session">🏷️ Session ${poster.sessionNo}</span>
+                        </div>
+                        
+                        <div class="poster-info">
+                            <div class="info-row">
+                                <span class="info-label">Registration</span>
+                                <span class="info-value"><strong>${poster.registrationNo}</strong></span>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-label">Presenter</span>
+                                <span class="info-value">${poster.presenterName}</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-label">Session</span>
+                                <span class="info-value">${poster.sessionName}</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-label">Title</span>
+                                <span class="info-value">${poster.abstractTitle}</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            resultsSection.innerHTML = html;
+        }
+
+        // Show initial state
+        function showInitialState() {
+            const resultsSection = document.getElementById('resultsSection');
+            resultsSection.innerHTML = `
+                <div class="no-results">
+                    <div class="no-results-icon">🔍</div>
+                    <div class="no-results-text">Ready to search!</div>
+                    <div class="no-results-hint">Enter a registration number or presenter name above</div>
+                </div>
+            `;
+        }
+
+        // Update statistics
+        function updateStats() {
+            document.getElementById('totalPosters').textContent = postersData.length;
+            
+            // Count unique sessions
+            const uniqueSessions = [...new Set(postersData.map(p => p.sessionNo))];
+            document.getElementById('totalSessions').textContent = uniqueSessions.length;
+        }
+    </script>
+</body>
+</html>
